@@ -1,41 +1,34 @@
 <!DOCTYPE html>
 <html lang="vi">
 <head>
-    <!-- Khai báo bảng mã tiếng Việt UTF-8 để không bị lỗi chữ -->
     <meta charset="UTF-8">
 
-    <!-- Giúp giao diện co giãn tốt trên điện thoại (Responsive) -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <!-- Tiêu đề hiển thị trên tab trình duyệt -->
     <title>Làng Gốm Bát Tràng - Làng Nghề Việt</title>
 
-    <!-- Phông chữ Google Fonts (có hỗ trợ tiếng Việt): Lora cho tiêu đề, Be Vietnam Pro cho nội dung -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600&family=Lora:wght@600;700&display=swap" rel="stylesheet">
 
-    <!-- Tất cả các trang dùng chung một file CSS -->
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <!-- HEADER: giống nhau ở mọi trang. Trang chi tiết làng nghề vẫn tô sáng mục "Danh Sách Làng Nghề" -->
     <header>
         <div class="logo">
             <h2>Làng Nghề Việt</h2>
         </div>
         <nav>
             <ul>
-                <li><a href="index.html">Trang Chủ</a></li>
-                <li><a href="lang-nghe.html" class="active">Danh Sách Làng Nghề</a></li>
-                <li><a href="san-pham.html">Sản Phẩm Nổi Bật</a></li>
-                <li><a href="lien-he.html">Liên Hệ</a></li>
+                <li><a href="index.php">Trang Chủ</a></li>
+                <li><a href="lang-nghe.php" class="active">Danh Sách Làng Nghề</a></li>
+                <li><a href="san-pham.php">Sản Phẩm Nổi Bật</a></li>
+<li><a href="lien-he.php">Liên Hệ</a></li>
             </ul>
         </nav>
     </header>
 
-    <!-- Dải tiêu đề của trang -->
     <section class="banner tieu-de-trang">
         <div class="banner-content">
             <h1>Làng Gốm Bát Tràng</h1>
@@ -45,7 +38,7 @@
 
     <main class="container chi-tiet">
 
-        <!-- Ảnh lớn đầu trang (CSS tự cắt về khung 16:8) -->
+        
         <img class="anh-chi-tiet" src="images/langgombattrang.webp" alt="Làng gốm Bát Tràng">
 
         <h2>Lịch sử hình thành và phát triển của làng gốm Bát Tràng</h2>
@@ -89,7 +82,6 @@
         <h2>Quy trình làm gốm Bát Tràng truyền thống</h2>
 <div class="quy-trinh-container">
 
-  <!-- Bước 1 -->
   <div class="buoc">
     <h3>1. Lựa chọn và xử lý đất sét</h3>
       <img src="images/GomBatTrang/dat-lam-gom-su-bat-trang1.jpeg" alt="Xử lý đất sét gốm Bát Tràng" loading="lazy">
@@ -97,7 +89,6 @@
     
   </div>
 
-  <!-- Bước 2 -->
   <div class="buoc">
     <h3>2. Tạo hình sản phẩm (Tạo dáng)</h3>
       <img src="images/GomBatTrang/taohinhgom.jpeg" alt="Tạo hình sản phẩm trên bàn xoay" loading="lazy">
@@ -109,7 +100,6 @@
     
   </div>
 
-  <!-- Bước 3 -->
   <div class="buoc">
     <h3>3. Sửa hàng mộc (Sơ nung và gọt sửa)</h3>
       <img src="images/GomBatTrang/phoigom.jpeg" alt="Sửa và gọt sản phẩm mộc" loading="lazy">
@@ -117,7 +107,6 @@
     
   </div>
 
-  <!-- Bước 4 -->
   <div class="buoc">
     <h3>4. Trang trí họa tiết</h3>
       <img src="images/GomBatTrang/trangtrigom.jpeg" alt="Vẽ họa tiết thủ công lên gốm" loading="lazy">
@@ -125,7 +114,6 @@
     
   </div>
 
-  <!-- Bước 5 -->
   <div class="buoc">
     <h3>5. Phủ men (Tráng men)</h3>
       <img src="images/GomBatTrang/quetmengom.jpeg" alt="Tráng men sản phẩm gốm" loading="lazy">
@@ -133,7 +121,6 @@
     
   </div>
 
-  <!-- Bước 6 -->
   <div class="buoc">
     <h3>6. Nung gốm</h3>
       <img src="images/GomBatTrang/nunggom.jpeg" alt="Nung gốm trong lò nhiệt độ cao" loading="lazy">
@@ -145,7 +132,6 @@
 <!-- MỤC SẢN PHẨM TIÊU BIỂU VÀ DÒNG MEN ĐẶC TRƯNG -->
 <section class="san-pham-men-section">
   
-  <!-- 1. Sản phẩm tiêu biểu -->
   <h2>Sản phẩm tiêu biểu</h2>
   <div class="card-grid">
     
@@ -175,7 +161,6 @@
 
   </div>
 
-  <!-- 2. Các dòng men độc đáo -->
   <h2>Các dòng men độc đáo làm nên thương hiệu</h2>
   <div class="card-grid">
 
@@ -206,11 +191,11 @@
 
 </section>
 
-        <a href="lang-nghe.html" class="btn-xem">Quay lại danh sách làng nghề</a>
+        <a href="lang-nghe.php" class="btn-xem">Quay lại danh sách làng nghề</a>
 
     </main>
 
-    <!-- FOOTER: giống nhau ở mọi trang -->
+   
     <footer>
         <p>&copy; 2026 - Đồ án cơ sở ngành | Sinh viên thực hiện: Nguyễn Minh Khang</p>
     </footer>

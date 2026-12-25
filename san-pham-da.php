@@ -1,36 +1,29 @@
 <!DOCTYPE html>
 <html lang="vi">
 <head>
-    <!-- Khai báo bảng mã tiếng Việt UTF-8 để không bị lỗi chữ -->
     <meta charset="UTF-8">
 
-    <!-- Giúp giao diện co giãn tốt trên điện thoại (Responsive) -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <!-- Tiêu đề hiển thị trên tab trình duyệt -->
     <title>Đá mỹ nghệ - Sản Phẩm Nổi Bật - Làng Nghề Việt</title>
 
-    <!-- Phông chữ Google Fonts (có hỗ trợ tiếng Việt): Lora cho tiêu đề, Be Vietnam Pro cho nội dung -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600&family=Lora:wght@600;700&display=swap" rel="stylesheet">
 
-    <!-- Tất cả các trang dùng chung một file CSS -->
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <!-- HEADER: giống nhau ở mọi trang, chỉ khác trang nào có class="active" -->
     <header>
         <div class="logo">
             <h2>Làng Nghề Việt</h2>
         </div>
         <nav>
             <ul>
-                <li><a href="index.html">Trang Chủ</a></li>
-                <li><a href="lang-nghe.html">Danh Sách Làng Nghề</a></li>
-                <li><a href="san-pham.html" class="active">Sản Phẩm Nổi Bật</a></li>
-                <li><a href="lien-he.html">Liên Hệ</a></li>
+                <li><a href="index.php">Trang Chủ</a></li>
+                <li><a href="lang-nghe.php">Danh Sách Làng Nghề</a></li>
+<li><a href="lien-he.php">Liên Hệ</a></li>
             </ul>
         </nav>
     </header>
@@ -48,7 +41,7 @@
         <!-- SẢN PHẨM CỦA LÀNG ĐÁ MỸ NGHỆ NON NƯỚC -->
         <section class="san-pham-men-section">
             <h2>Làng Đá Mỹ Nghệ Non Nước</h2>
-            <p>Xem thêm về <a href="non-nuoc.html">Làng Đá Mỹ Nghệ Non Nước</a>.</p>
+            <p>Xem thêm về <a href="non-nuoc.php">Làng Đá Mỹ Nghệ Non Nước</a>.</p>
 
   <h3>Sản phẩm tiêu biểu</h3>
   <div class="card-grid">
@@ -100,15 +93,11 @@
   </div>
         </section>
 
-        <!-- THÊM LÀNG NGHỀ MỚI CÓ CÙNG LOẠI SẢN PHẨM:
-             copy cả khối <section class="san-pham-men-section"> ... </section> ở trên, dán xuống đây,
-             rồi đổi tên làng, đường dẫn trang làng và các card sản phẩm. -->
 
-        <a href="san-pham.html" class="btn-xem">Quay lại sản phẩm nổi bật</a>
+        <a href="san-pham.php" class="btn-xem">Quay lại sản phẩm nổi bật</a>
 
     </main>
 
-    <!-- FOOTER: giống nhau ở mọi trang -->
     <footer>
         <p>&copy; 2026 - Đồ án cơ sở ngành | Sinh viên thực hiện: Nguyễn Minh Khang</p>
     </footer>

@@ -1,41 +1,34 @@
 <!DOCTYPE html>
 <html lang="vi">
 <head>
-    <!-- Khai báo bảng mã tiếng Việt UTF-8 để không bị lỗi chữ -->
     <meta charset="UTF-8">
 
-    <!-- Giúp giao diện co giãn tốt trên điện thoại (Responsive) -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <!-- Tiêu đề hiển thị trên tab trình duyệt -->
     <title>Làng Trống Đọi Tam - Làng Nghề Việt</title>
 
-    <!-- Phông chữ Google Fonts (có hỗ trợ tiếng Việt): Lora cho tiêu đề, Be Vietnam Pro cho nội dung -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600&family=Lora:wght@600;700&display=swap" rel="stylesheet">
 
-    <!-- Tất cả các trang dùng chung một file CSS -->
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <!-- HEADER: giống nhau ở mọi trang. Trang chi tiết làng nghề vẫn tô sáng mục "Danh Sách Làng Nghề" -->
     <header>
         <div class="logo">
             <h2>Làng Nghề Việt</h2>
         </div>
         <nav>
             <ul>
-                <li><a href="index.html">Trang Chủ</a></li>
-                <li><a href="lang-nghe.html" class="active">Danh Sách Làng Nghề</a></li>
-                <li><a href="san-pham.html">Sản Phẩm Nổi Bật</a></li>
-                <li><a href="lien-he.html">Liên Hệ</a></li>
+                <li><a href="index.php">Trang Chủ</a></li>
+                <li><a href="lang-nghe.php" class="active">Danh Sách Làng Nghề</a></li>
+                <li><a href="san-pham.php">Sản Phẩm Nổi Bật</a></li>
+<li><a href="lien-he.php">Liên Hệ</a></li>
             </ul>
         </nav>
     </header>
 
-    <!-- Dải tiêu đề của trang -->
     <section class="banner tieu-de-trang">
         <div class="banner-content">
             <h1>Làng Trống Đọi Tam</h1>
@@ -45,30 +38,24 @@
 
     <main class="container chi-tiet">
 
-        <!-- LƯU Ý: chỗ nào bôi vàng (thẻ <mark>) là chỗ CHƯA ĐIỀN. Điền xong thì xóa thẻ <mark> và dấu [ ]. -->
 
-        <!-- Ảnh lớn đầu trang (CSS tự cắt về khung 16:8) -->
         <img class="anh-chi-tiet" src="images/langtrongdoitam.jpg" alt="Làng Trống Đọi Tam">
 
         <!-- MỤC LỊCH SỬ LÀNG TRỐNG ĐỌI TAM -->
 <section class="lich-su-doi-tam">
   <h2>Lịch sử hình thành và phát triển Làng trống Đọi Tam</h2>
 
-  <!-- 1. Khởi nguồn và Tổ nghề -->
   <h3>1. Huyền tích năm 986 và Công đức hai anh em Tổ nghề (Thế kỷ X)</h3>
   <p>Làng nghề trống Đọi Tam nằm dưới chân núi Đọi linh thiêng, thuộc xã Tiên Sơn, thị xã Duy Tiên, tỉnh Hà Nam. Với bề dày lịch sử hơn 1.000 năm, Đọi Tam được mệnh danh là cái nôi của nghề làm trống truyền thống nổi tiếng bậc nhất Việt Nam.</p>
   <p>Theo sử sách và thần tích của làng ghi lại, nghề làm trống tại đây khởi nguồn từ <strong>năm 986</strong> (thời Tiền Lê). Khi nghe tin vua <strong>Lê Đại Hành</strong> chuẩn bị về chân núi Đọi làm lễ Tịch điền (cày ruộng khuyến nông), hai anh em nghệ nhân tài hoa là <strong>Nguyễn Đức Năng</strong> và <strong>Nguyễn Đức Bản</strong> đã tự tay chế tác một chiếc trống sấm cực lớn để dâng lên nhà vua. Tiếng trống vang rền như sấm dậy khiến nhà vua vô cùng hài lòng và ban thưởng trọng hậu. Từ đó, hai cụ đã truyền dạy bí quyết làm trống cho dân làng và được tôn vinh làm <strong>Tổ nghề trống Đọi Tam</strong>.</p>
 
-  <!-- 2. Thời kỳ phát triển và Cung tiến Triều đình -->
   <h3>2. Đỉnh cao kỹ thuật bưng trống và Cung tiến Triều đình (Thế kỷ XI – Đầu thế kỷ XX)</h3>
   <p>Trải qua các triều đại Lý, Trần, Lê, Nguyễn, tiếng trống Đọi Tam đã đồng hành cùng những sự kiện trọng đại của dân tộc: từ trống trận thúc quân, trống chầu hát ả đào, trống đình chùa cho đến trống trường học. Đặc biệt, thợ trống Đọi Tam nổi tiếng khắp cả nước với bí quyết chọn gỗ mít lõi, thuộc da trâu cái và kỹ thuật <strong>bưng trống (căng mặt da)</strong> để tạo ra âm thanh vang, đầm và bền bỉ hàng chục năm.</p>
   <p>Dưới thời nhà Nguyễn, nhiều hiệp thợ giỏi của làng Đọi Tam được triệu tập vào Kinh đô Huế để chế tác các bộ trống đại cung đình phục vụ nghi lễ tế Nam Giao và triều hội.</p>
 
-  <!-- 3. Thời kỳ Hợp tác xã và Thăng trầm -->
   <h3>3. Thăng trầm lịch sử và Duy trì nghề truyền thống (Giữa – Cuối thế kỷ XX)</h3>
   <p>Trong hai cuộc kháng chiến chống Pháp và chống Mỹ, tiếng trống Đọi Tam vang lên khắp các miền quê cổ vũ tinh thần toàn dân kháng chiến. Giai đoạn bao cấp, địa phương thành lập hợp tác xã làm trống, cung cấp trống trường học và trống nghi lễ cho khắp các tỉnh thành miền Bắc.</p>
 
-  <!-- 4. Kỷ lục Quốc gia và Vinh danh Di sản -->
   <h3>4. Xác lập Kỷ lục Việt Nam và Vinh danh Di sản Quốc gia (Từ năm 2000 – Nay)</h3>
   <p>Bước sang thời kỳ hội nhập, các nghệ nhân làng Đọi Tam (tiêu biểu như Nghệ nhân Nhân dân Phạm Chí Khang, nghệ nhân Lê Ngọc Hùng...) đã chế tác thành công nhiều bộ trống khổng lồ mang tầm vóc quốc gia, khẳng định tay nghề đỉnh cao của làng nghề nghìn năm tuổi.</p>
   <ul>
@@ -131,7 +118,6 @@
        <!-- MỤC SẢN PHẨM TIÊU BIỂU VÀ KỸ THUẬT CHẾ TÁC TRỐNG ĐỌI TAM -->
 <section class="san-pham-men-section">
   
-  <!-- 1. Sản phẩm tiêu biểu -->
   <h2>Sản phẩm tiêu biểu</h2>
   <div class="card-grid">
     
@@ -161,7 +147,6 @@
 
   </div>
 
-  <!-- 2. Các dòng chất liệu &amp; kỹ thuật độc đáo -->
   <h2>Các kỹ thuật chế tác làm nên thương hiệu</h2>
   <div class="card-grid">
 
@@ -193,11 +178,10 @@
 
 </section>
 
-        <a href="lang-nghe.html" class="btn-xem">Quay lại danh sách làng nghề</a>
+        <a href="lang-nghe.php" class="btn-xem">Quay lại danh sách làng nghề</a>
 
     </main>
 
-    <!-- FOOTER: giống nhau ở mọi trang -->
     <footer>
         <p>&copy; 2026 - Đồ án cơ sở ngành | Sinh viên thực hiện: Nguyễn Minh Khang</p>
     </footer>

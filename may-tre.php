@@ -1,36 +1,30 @@
 <!DOCTYPE html>
 <html lang="vi">
 <head>
-    <!-- Khai báo bảng mã tiếng Việt UTF-8 để không bị lỗi chữ -->
     <meta charset="UTF-8">
 
-    <!-- Giúp giao diện co giãn tốt trên điện thoại (Responsive) -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <!-- Tiêu đề hiển thị trên tab trình duyệt -->
     <title>Làng Mây Tre Đan - Làng Nghề Việt</title>
 
-    <!-- Phông chữ Google Fonts (có hỗ trợ tiếng Việt): Lora cho tiêu đề, Be Vietnam Pro cho nội dung -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600&family=Lora:wght@600;700&display=swap" rel="stylesheet">
 
-    <!-- Tất cả các trang dùng chung một file CSS -->
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <!-- HEADER: giống nhau ở mọi trang. Trang chi tiết làng nghề vẫn tô sáng mục "Danh Sách Làng Nghề" -->
     <header>
         <div class="logo">
             <h2>Làng Nghề Việt</h2>
         </div>
         <nav>
             <ul>
-                <li><a href="index.html">Trang Chủ</a></li>
-                <li><a href="lang-nghe.html" class="active">Danh Sách Làng Nghề</a></li>
-                <li><a href="san-pham.html">Sản Phẩm Nổi Bật</a></li>
-                <li><a href="lien-he.html">Liên Hệ</a></li>
+                <li><a href="index.php">Trang Chủ</a></li>
+                <li><a href="lang-nghe.php" class="active">Danh Sách Làng Nghề</a></li>
+                <li><a href="san-pham.php">Sản Phẩm Nổi Bật</a></li>
+<li><a href="lien-he.php">Liên Hệ</a></li>
             </ul>
         </nav>
     </header>
@@ -45,28 +39,22 @@
 
     <main class="container chi-tiet">
 
-        <!-- Ảnh lớn đầu trang (CSS tự cắt về khung 16:8) -->
         <img class="anh-chi-tiet" src="images/langmaytredan.jpg" alt="Làng mây tre đan">
 
-        <!-- MỤC LỊCH SỬ LÀNG MÂY TRE ĐAN PHÚ VINH -->
 <section class="lich-su-may-tre-dan">
   <h2>Lịch sử hình thành và phát triển Làng mây tre đan Phú Vinh</h2>
 
-  <!-- 1. Khởi nguồn và Tên gọi -->
   <h3>1. Khởi nguồn nghề đan lát và Tên gọi xưa (Thế kỷ XVII)</h3>
   <p>Làng nghề mây tre đan Phú Vinh nằm tại xã Phú Nghĩa, huyện Chương Mỹ, thành phố Hà Nội (xưa kia có tên gọi dân gian là làng <strong>Phú Hoa Trang</strong>, nghĩa là vùng đất được trời ban cho sự khéo léo hoa tay).</p>
   <p>Theo sử sách và thần phả của làng ghi lại, nghề đan lát tại đây đã hình thành từ khoảng <strong>thế kỷ XVII</strong> (thời nhà Lê Trung Hưng). Ban đầu, người dân tận dụng nguồn nguyên liệu tre, nứa, mây dồi dào sẵn có trong tự nhiên để đan các vật dụng thiết yếu phục vụ đời sống nông nghiệp như thúng, mủng, giần, sàng, rổ, rá... Nhờ đôi bàn tay tài hoa, sản phẩm của người dân Phú Hoa Trang nhanh chóng nổi tiếng khắp vùng bởi độ bền chắc và đường đan đều tăm tắp.</p>
 
-  <!-- 2. Bước ngoặt nghệ thuật và Tiến cung -->
   <h3>2. Đỉnh cao kỹ thuật đan nghệ thuật và Sản phẩm tiến cung (Thế kỷ XVIII – Đầu thế kỷ XX)</h3>
   <p>Bước sang thế kỷ XVIII – XIX (thời nhà Nguyễn), nghệ nhân Phú Vinh không chỉ dừng lại ở đồ gia dụng thông thường mà đã sáng tạo ra các kỹ thuật đan khó như đan lóng mốt, lóng đôi, đan xương cá, đan hoa văn chữ Thọ, chữ Vạn... Nhiều vật phẩm tinh xảo như khay trà, hộp đựng trầu, mũ quan, liễn thờ bằng mây giang đã được chọn làm đồ <strong>tiến cung</strong> dâng lên vua chúa.</p>
   <p>Đầu thế kỷ XX, tại các kỳ đấu xảo (triển lãm thủ công mỹ nghệ) ở Hà Nội và Paris (Pháp), các sản phẩm mây tre đan Phú Vinh như bình hoa, chụp đèn, tranh chân dung đan bằng mây đã giành được nhiều giải thưởng lớn, mở ra bước ngoặt đưa nghề đan lát trở thành một bộ môn nghệ thuật thủ công mỹ nghệ cao cấp.</p>
 
-  <!-- 3. Thời kỳ Hợp tác xã và Xuất khẩu -->
   <h3>3. Thời kỳ Hợp tác xã và Mở rộng thị trường (Giữa thế kỷ XX)</h3>
   <p>Sau năm 1954 và trong suốt thời kỳ bao cấp, làng Phú Vinh thành lập các hợp tác xã thủ công nghiệp quy mô lớn, thu hút hàng nghìn lao động tham gia sản xuất. Giai đoạn này, sản phẩm mây tre đan Phú Vinh chủ yếu được xuất khẩu sang Liên Xô và các nước Đông Âu, đóng góp nguồn ngoại tệ quan trọng cho đất nước và giữ vững ngọn lửa nghề truyền thống qua những năm tháng chiến tranh.</p>
 
-  <!-- 4. Hội nhập quốc tế và Vinh danh Di sản -->
   <h3>4. Đổi mới, Hội nhập quốc tế và Vinh danh Di sản (Từ 1986 đến nay)</h3>
   <p>Từ sau công cuộc Đổi mới năm 1986, các hộ gia đình và doanh nghiệp tại Phú Vinh chủ động nắm bắt xu hướng tiêu dùng xanh của thế giới. Các nghệ nhân (tiêu biểu như Nghệ nhân Nhân dân Nguyễn Văn Trung, Nghệ nhân Ưu tú Nguyễn Văn Tĩnh...) đã sáng tạo ra hàng nghìn mẫu mã mới, kết hợp mây tre với gốm sứ, sơn mài và gỗ để tạo nên các sản phẩm nội thất, trang trí cao cấp.</p>
   <ul>
@@ -128,7 +116,6 @@
 <!-- MỤC SẢN PHẨM TIÊU BIỂU VÀ DÒNG KỸ THUẬT MÂY TRE ĐAN PHÚ VINH -->
 <section class="san-pham-men-section">
   
-  <!-- 1. Sản phẩm tiêu biểu -->
   <h2>Sản phẩm tiêu biểu</h2>
   <div class="card-grid">
     
@@ -158,7 +145,6 @@
 
   </div>
 
-  <!-- 2. Các kỹ thuật đan đặc trưng -->
   <h2>Các kỹ thuật đan làm nên thương hiệu</h2>
   <div class="card-grid">
 
@@ -190,11 +176,10 @@
 
 </section>
 
-        <a href="lang-nghe.html" class="btn-xem">Quay lại danh sách làng nghề</a>
+        <a href="lang-nghe.php" class="btn-xem">Quay lại danh sách làng nghề</a>
 
     </main>
 
-    <!-- FOOTER: giống nhau ở mọi trang -->
     <footer>
         <p>&copy; 2026 - Đồ án cơ sở ngành | Sinh viên thực hiện: Nguyễn Minh Khang</p>
     </footer>

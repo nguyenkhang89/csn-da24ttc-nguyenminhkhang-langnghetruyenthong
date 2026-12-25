@@ -1,41 +1,35 @@
 <!DOCTYPE html>
 <html lang="vi">
 <head>
-    <!-- Khai báo bảng mã tiếng Việt UTF-8 để không bị lỗi chữ -->
     <meta charset="UTF-8">
 
-    <!-- Giúp giao diện co giãn tốt trên điện thoại (Responsive) -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <!-- Tiêu đề hiển thị trên tab trình duyệt -->
     <title>Làng Đúc Đồng Đại Bái - Làng Nghề Việt</title>
 
-    <!-- Phông chữ Google Fonts (có hỗ trợ tiếng Việt): Lora cho tiêu đề, Be Vietnam Pro cho nội dung -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600&family=Lora:wght@600;700&display=swap" rel="stylesheet">
 
-    <!-- Tất cả các trang dùng chung một file CSS -->
+    
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <!-- HEADER: giống nhau ở mọi trang. Trang chi tiết làng nghề vẫn tô sáng mục "Danh Sách Làng Nghề" -->
     <header>
         <div class="logo">
             <h2>Làng Nghề Việt</h2>
         </div>
         <nav>
             <ul>
-                <li><a href="index.html">Trang Chủ</a></li>
-                <li><a href="lang-nghe.html" class="active">Danh Sách Làng Nghề</a></li>
-                <li><a href="san-pham.html">Sản Phẩm Nổi Bật</a></li>
-                <li><a href="lien-he.html">Liên Hệ</a></li>
+                <li><a href="index.php">Trang Chủ</a></li>
+                <li><a href="lang-nghe.php" class="active">Danh Sách Làng Nghề</a></li>
+                <li><a href="san-pham.php">Sản Phẩm Nổi Bật</a></li>
+<li><a href="lien-he.php">Liên Hệ</a></li>
             </ul>
         </nav>
     </header>
 
-    <!-- Dải tiêu đề của trang -->
     <section class="banner tieu-de-trang">
         <div class="banner-content">
             <h1>Làng Đúc Đồng Đại Bái</h1>
@@ -45,19 +39,16 @@
 
     <main class="container chi-tiet">
 
-        <!-- Ảnh lớn đầu trang (CSS tự cắt về khung 16:8) -->
         <img class="anh-chi-tiet" src="images/langducdongdaibai.jpg" alt="Làng đúc đồng Đại Bái">
 
         <!-- MỤC LỊCH SỬ LÀNG ĐÚC ĐỒNG ĐẠI BÁI -->
 <section class="lich-su-dai-bai">
   <h2>Lịch sử hình thành và phát triển Làng đúc đồng Đại Bái</h2>
 
-  <!-- 1. Khởi nguồn di sản -->
   <h3>1. Khởi nguồn di sản và Công đức Tổ nghề (Thế kỷ XI)</h3>
   <p>Làng Đại Bái thuộc xã Đại Bái, huyện Gia Bình, tỉnh Bắc Ninh (xưa kia có tên nôm là <strong>làng Bưởi</strong>). Nghề gò đúc đồng tại đây có lịch sử lâu đời bậc nhất Việt Nam với bề dày gần 1.000 năm tồn tại.</p>
   <p>Khởi nguồn của làng gắn liền với công lao to lớn của Thái úy <strong>Nguyễn Công Truyền</strong> (989 – 1060), một vị quan thời nhà Lý. Sau khi từ quan về quê, ông đã tổng hợp kinh nghiệm và truyền dạy cho dân làng kỹ thuật gò, dệt, đúc các sản phẩm bằng đồng như mâm, nồi, thau, chậu... Nhớ ơn công đức dạy nghề giúp dân phồn thịnh, khi ông qua đời, nhân dân đã lập đền thờ và tôn vinh ông làm <strong>Tổ nghề gò đúc đồng Đại Bái</strong> (ngày hội làng diễn ra vào ngày 29 tháng 9 âm lịch hằng năm).</p>
 
-  <!-- 2. Bước ngoặt chuyên môn hóa -->
   <h3>2. Bước ngoặt tổ chức phường nghề dưới thời nhà Lê (Thế kỷ XV)</h3>
   <p>Đến đầu thế kỷ XV (thời nhà Lê), nghề làm đồng ở Đại Bái có bước phát triển vọt bậc nhờ công lao của ngài <strong>Thần cơ kĩ Lương Nhữ Hộc</strong> cùng các vị tiền bối. Làng bắt đầu có sự phân công lao động chuyên môn hóa cao, chia thành 4 xóm (4 phường nghề chính):</p>
   <ul>
@@ -68,16 +59,13 @@
   </ul>
   <p>Sự chuyên môn hóa sâu sắc này giúp sản phẩm Đại Bái đạt độ xảo diệu tinh tế, nhanh chóng chiếm lĩnh thị trường Kinh kỳ Thăng Long và các trấn xung quanh.</p>
 
-  <!-- 3. Đỉnh cao kỹ thuật -->
   <h3>3. Đỉnh cao kỹ thuật Khảm tam khí - Ngũ khí (Thời Nguyễn &amp; Pháp thuộc)</h3>
   <p>Đến thời nhà Nguyễn và đầu thế kỷ XX, nghệ nhân Đại Bái không chỉ dừng lại ở các đồ gia dụng gò thủ công mà đã vươn lên đỉnh cao của nghệ thuật đúc mỹ nghệ với kỹ thuật <strong>Khảm tam khí</strong> (khảm bạc, đồng đỏ, đồng vàng lên bề mặt sản phẩm) và <strong>Khảm ngũ khí</strong> (thêm vàng và đồng đen/xanh).</p>
   <p>Sản phẩm của làng như đỉnh hương, lư đồng, tượng Phật, đồ thờ cúng được triều đình nhà Nguyễn ưa chuộng, chọn làm vật phẩm tiến cống và trang trí trong các cung điện, đền chùa lớn khắp cả nước.</p>
 
-  <!-- 4. Thăng trầm và Khai phóng -->
   <h3>4. Thăng trầm thời kỳ chiến tranh và bao cấp (Giữa thế kỷ XX)</h3>
   <p>Trải qua hai cuộc kháng chiến chống Pháp và chống Mỹ, nguyên liệu đồng trở nên khan hiếm (được ưu tiên cho quốc phòng), làng nghề gặp muôn vàn khó khăn. Nhiều lò đúc phải đóng cửa, thợ giỏi phải làm các công việc khác. Bước sang thời kỳ bao cấp, sản xuất tập trung theo mô hình Hợp tác xã nhưng quy mô bị thu hẹp.</p>
 
-  <!-- 5. Phục hưng và Vinh danh -->
   <h3>5. Phục hưng, Hiện đại hóa và Vinh danh Di sản (Từ 1986 đến nay)</h3>
   <p>Thực hiện chính sách Đổi mới từ năm 1986, làng Đại Bái nhanh chóng chuyển đổi sang mô hình doanh nghiệp tư nhân và hộ gia đình. Các nghệ nhân đã kết hợp kỹ thuật truyền thống với máy móc hiện đại (như máy chạm vi tính, lò nung cải tiến) để nâng cao năng suất.</p>
   <ul>
@@ -139,7 +127,6 @@
 <!-- MỤC SẢN PHẨM TIÊU BIỂU VÀ DÒNG NGHỆ THUẬT ĐẠI BÁI -->
 <section class="san-pham-men-section">
   
-  <!-- 1. Sản phẩm tiêu biểu -->
   <h2>Sản phẩm tiêu biểu</h2>
   <div class="card-grid">
     
@@ -169,7 +156,6 @@
 
   </div>
 
-  <!-- 2. Các dòng kỹ thuật độc đáo -->
   <h2>Các dòng kỹ thuật độc đáo làm nên thương hiệu</h2>
   <div class="card-grid">
 
@@ -200,11 +186,10 @@
   </div>
 
 </section>
-        <a href="lang-nghe.html" class="btn-xem">Quay lại danh sách làng nghề</a>
+        <a href="lang-nghe.php" class="btn-xem">Quay lại danh sách làng nghề</a>
 
     </main>
 
-    <!-- FOOTER: giống nhau ở mọi trang -->
     <footer>
         <p>&copy; 2026 - Đồ án cơ sở ngành | Sinh viên thực hiện: Nguyễn Minh Khang</p>
     </footer>

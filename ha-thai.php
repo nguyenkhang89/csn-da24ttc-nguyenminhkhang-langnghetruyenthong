@@ -1,36 +1,30 @@
 <!DOCTYPE html>
 <html lang="vi">
 <head>
-    <!-- Khai báo bảng mã tiếng Việt UTF-8 để không bị lỗi chữ -->
     <meta charset="UTF-8">
 
-    <!-- Giúp giao diện co giãn tốt trên điện thoại (Responsive) -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <!-- Tiêu đề hiển thị trên tab trình duyệt -->
     <title>Làng Sơn Mài Hạ Thái - Làng Nghề Việt</title>
 
-    <!-- Phông chữ Google Fonts (có hỗ trợ tiếng Việt): Lora cho tiêu đề, Be Vietnam Pro cho nội dung -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600&family=Lora:wght@600;700&display=swap" rel="stylesheet">
 
-    <!-- Tất cả các trang dùng chung một file CSS -->
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <!-- HEADER: giống nhau ở mọi trang. Trang chi tiết làng nghề vẫn tô sáng mục "Danh Sách Làng Nghề" -->
     <header>
         <div class="logo">
             <h2>Làng Nghề Việt</h2>
         </div>
         <nav>
             <ul>
-                <li><a href="index.html">Trang Chủ</a></li>
-                <li><a href="lang-nghe.html" class="active">Danh Sách Làng Nghề</a></li>
-                <li><a href="san-pham.html">Sản Phẩm Nổi Bật</a></li>
-                <li><a href="lien-he.html">Liên Hệ</a></li>
+                <li><a href="index.php">Trang Chủ</a></li>
+                <li><a href="lang-nghe.php" class="active">Danh Sách Làng Nghề</a></li>
+                <li><a href="san-pham.php">Sản Phẩm Nổi Bật</a></li>
+<li><a href="lien-he.php">Liên Hệ</a></li>
             </ul>
         </nav>
     </header>
@@ -46,28 +40,23 @@
     <main class="container chi-tiet">
 
        
-        <!-- Ảnh lớn đầu trang (CSS tự cắt về khung 16:8) -->
         <img class="anh-chi-tiet" src="images/langsonmai.jpg" alt="Làng Sơn Mài Hạ Thái">
 
         <!-- MỤC LỊCH SỬ LÀNG SƠN MÀI HẠ THÁI -->
 <section class="lich-su-son-mai">
   <h2>Lịch sử hình thành và phát triển Làng sơn mài Hạ Thái</h2>
 
-  <!-- 1. Khởi nguồn và Tổ nghề -->
   <h3>1. Khởi nguồn từ nghề sơn thếp cung đình (Thế kỷ XVII)</h3>
   <p>Làng nghề sơn mài Hạ Thái thuộc xã Duyên Thái, huyện Thường Tín, thành phố Hà Nội (xưa kia có tên nôm là <strong>làng Cướm</strong>). Với bề dày lịch sử hơn 300 năm, nơi đây được mệnh danh là một trong những chiếc nôi của nghệ thuật sơn mài truyền thống Việt Nam.</p>
   <p>Theo sử sách và thần phả của làng ghi lại, nghề sơn tại Hạ Thái đã hình thành từ khoảng <strong>thế kỷ XVII</strong> (thời nhà Lê Trung Hưng). Ban đầu, người dân chuyên làm nghề sơn then, sơn son thếp vàng phục vụ cho việc trang trí cung điện, đền chùa, hoành phi, câu đối và kiệu rước cung đình. Nhân dân trong làng tôn vinh cụ <strong>Trần Lư</strong> (1470 – 1540, vị quan thời Lê Sơ có công lớn trong việc phát triển kỹ thuật chế biến nhựa sơn) làm Tổ nghề sơn truyền thống.</p>
 
-  <!-- 2. Bước ngoặt chuyển sang tranh sơn mài nghệ thuật -->
   <h3>2. Bước ngoặt "Sơn mài" và Sự giao thoa Đông – Tây (Thập niên 1930)</h3>
   <p>Bước ngoặt lịch sử vĩ đại nhất của làng Hạ Thái diễn ra vào những năm 1930, khi các họa sĩ bậc thầy của Trường Cao đẳng Mỹ thuật Đông Dương (như Nguyễn Gia Trí, Trần Văn Cẩn, Tô Ngọc Vân...) về làng nghiên cứu chất liệu. Họ đã kết hợp với các nghệ nhân tài hoa của Hạ Thái để thử nghiệm kỹ thuật <strong>mài phẳng</strong> các lớp sơn ta chồng lên nhau, kết hợp với vỏ trứng, vỏ trai, vàng quỳ, bạc thếp.</p>
   <p>Từ đó, thuật ngữ <strong>"Sơn mài"</strong> chính thức ra đời, đưa nghề thủ công truyền thống của Hạ Thái bước lên đỉnh cao mới: từ đồ thờ cúng chuyển sang sáng tác tranh sơn mài nghệ thuật và đồ mỹ nghệ cao cấp mang tầm vóc quốc tế.</p>
 
-  <!-- 3. Thời kỳ Hợp tác xã và Xuất khẩu -->
   <h3>3. Thời kỳ Hợp tác xã và Xuất khẩu sang Đông Âu (Giữa thế kỷ XX)</h3>
   <p>Sau năm 1954, làng Hạ Thái thành lập các hợp tác xã sơn mài quy mô lớn. Trong suốt giai đoạn bao cấp, các sản phẩm sơn mài mỹ nghệ Hạ Thái (bình hoa, hộp đựng trang sức, khay trà, tranh phong cảnh...) được xuất khẩu mạnh mẽ sang Liên Xô và các nước Đông Âu, vừa tạo sinh kế ổn định cho người dân vừa khẳng định vị thế thủ công mỹ nghệ Việt Nam.</p>
 
-  <!-- 4. Đổi mới, Hội nhập và Vinh danh Di sản -->
   <h3>4. Đổi mới, Sáng tạo và Vinh danh Di sản (Từ năm 2000 – Nay)</h3>
   <p>Sau thời kỳ Đổi mới, các nghệ nhân Hạ Thái (tiêu biểu như Nghệ nhân Ưu tú Đỗ Trọng Đoàn, nghệ nhân Nguyễn Thị Hồi...) đã không ngừng cải tiến kỹ thuật, sáng tạo ra nhiều bảng màu sơn ta độc đáo mà trước đây chưa từng có, đồng thời kết hợp sơn mài trên nhiều chất liệu mới như gỗ, gốm sứ, tre nứa, composite.</p>
   <ul>
@@ -130,7 +119,6 @@
       <!-- MỤC SẢN PHẨM TIÊU BIỂU VÀ DÒNG CHẾ TÁC SƠN MÀI HẠ THÁI -->
 <section class="san-pham-men-section">
   
-  <!-- 1. Sản phẩm tiêu biểu -->
   <h2>Sản phẩm tiêu biểu</h2>
   <div class="card-grid">
     
@@ -160,7 +148,6 @@
 
   </div>
 
-  <!-- 2. Các dòng kỹ thuật độc đáo -->
   <h2>Các kỹ thuật chế tác làm nên thương hiệu</h2>
   <div class="card-grid">
 
@@ -192,11 +179,10 @@
 
 </section>
 
-        <a href="lang-nghe.html" class="btn-xem">Quay lại danh sách làng nghề</a>
+        <a href="lang-nghe.php" class="btn-xem">Quay lại danh sách làng nghề</a>
 
     </main>
 
-    <!-- FOOTER: giống nhau ở mọi trang -->
     <footer>
         <p>&copy; 2026 - Đồ án cơ sở ngành | Sinh viên thực hiện: Nguyễn Minh Khang</p>
     </footer>

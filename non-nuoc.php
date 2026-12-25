@@ -1,36 +1,30 @@
 <!DOCTYPE html>
 <html lang="vi">
 <head>
-    <!-- Khai báo bảng mã tiếng Việt UTF-8 để không bị lỗi chữ -->
     <meta charset="UTF-8">
 
-    <!-- Giúp giao diện co giãn tốt trên điện thoại (Responsive) -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <!-- Tiêu đề hiển thị trên tab trình duyệt -->
     <title>Làng Đá Mỹ Nghệ Non Nước - Làng Nghề Việt</title>
 
-    <!-- Phông chữ Google Fonts (có hỗ trợ tiếng Việt): Lora cho tiêu đề, Be Vietnam Pro cho nội dung -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600&family=Lora:wght@600;700&display=swap" rel="stylesheet">
 
-    <!-- Tất cả các trang dùng chung một file CSS -->
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <!-- HEADER: giống nhau ở mọi trang. Trang chi tiết làng nghề vẫn tô sáng mục "Danh Sách Làng Nghề" -->
     <header>
         <div class="logo">
             <h2>Làng Nghề Việt</h2>
         </div>
         <nav>
             <ul>
-                <li><a href="index.html">Trang Chủ</a></li>
-                <li><a href="lang-nghe.html" class="active">Danh Sách Làng Nghề</a></li>
-                <li><a href="san-pham.html">Sản Phẩm Nổi Bật</a></li>
-                <li><a href="lien-he.html">Liên Hệ</a></li>
+                <li><a href="index.php">Trang Chủ</a></li>
+                <li><a href="lang-nghe.php" class="active">Danh Sách Làng Nghề</a></li>
+                <li><a href="san-pham.php">Sản Phẩm Nổi Bật</a></li>
+<li><a href="lien-he.php">Liên Hệ</a></li>
             </ul>
         </nav>
     </header>
@@ -46,29 +40,23 @@
     <main class="container chi-tiet">
 
         
-        <!-- Ảnh lớn đầu trang (CSS tự cắt về khung 16:8) -->
         <img class="anh-chi-tiet" src="images/damynghe.jpeg" alt="Làng Đá Mỹ Nghệ Non Nước">
 
-       <!-- MỤC LỊCH SỬ LÀNG ĐÁ MỸ NGHỆ NON NƯỚC -->
 <section class="lich-su-non-nuoc">
   <h2>Lịch sử hình thành và phát triển Làng đá mỹ nghệ Non Nước</h2>
 
-  <!-- 1. Khởi nguồn và Tổ nghề -->
   <h3>1. Khởi nguồn dưới chân núi Ngũ Hành Sơn và Công đức Tổ nghề (Thế kỷ XVII)</h3>
   <p>Làng đá mỹ nghệ Non Nước nằm dưới chân danh thắng <strong>Ngũ Hành Sơn</strong>, thuộc phường Hòa Hải, quận Ngũ Hành Sơn, thành phố Đà Nẵng. Nghề điêu khắc đá tại đây có bề dày lịch sử gần 400 năm, gắn liền với nguồn đá cẩm thạch tự nhiên phong phú của vùng núi Ngũ Hành.</p>
   <p>Theo sử sách và gia phả ghi lại, người khai sáng nghề điêu khắc đá tại đây là cụ <strong>Huỳnh Bá Quát</strong> (quê gốc ở Thanh Hóa). Vào khoảng cuối thế kỷ XVII (khoảng năm 1675), trong quá trình di cư vào phương Nam khai khẩn đất đai, nhận thấy chất đá cẩm thạch tại Ngũ Hành Sơn có vân đẹp, độ cứng và độ mịn lý tưởng, cụ đã truyền dạy kỹ thuật đục đẽo đá cho người dân địa phương. Để tưởng nhớ công ơn khai sáng, người dân đã lập đền thờ tôn vinh cụ làm <strong>Tổ nghề đá mỹ nghệ Non Nước</strong> (tổ chức giỗ Tổ vào ngày 16 tháng 3 âm lịch hằng năm).</p>
 
-  <!-- 2. Thời kỳ phát triển và Phục vụ Triều Nguyễn -->
   <h3>2. Đỉnh cao kỹ thuật chạm khắc và Phục vụ Kinh đô Huế (Thế kỷ XVIII – Đầu thế kỷ XX)</h3>
   <p>Ban đầu, người dân Non Nước chỉ chế tác các vật dụng phục vụ đời sống hằng ngày như cối giã gạo, chày đá, bia mộ, đá kê chân cột nhà. Đến thế kỷ XIX (triều đại nhà Nguyễn), tay nghề của thợ đá Non Nước phát triển vượt bậc, vươn lên đỉnh cao của nghệ thuật điêu khắc tinh xảo.</p>
   <p>Nhiều nghệ nhân tài hoa của làng được triều đình nhà Nguyễn triệu tập ra Kinh đô Huế để trực tiếp tham gia chế tác các công trình kiến trúc cung đình, lăng tẩm (lăng Minh Mạng, Tự Đức, Khải Định...), tượng quan văn võ, voi ngựa đá và các bức phù điêu rồng phượng. Từ đó, tiếng tăm của đá mỹ nghệ Non Nước vang danh khắp cả nước.</p>
 
-  <!-- 3. Thăng trầm và Chuyển đổi nguyên liệu -->
   <h3>3. Thăng trầm chiến tranh và Bước ngoặt bảo vệ di sản thiên nhiên (Giữa – Cuối thế kỷ XX)</h3>
   <p>Trải qua hai cuộc kháng chiến ác liệt, Ngũ Hành Sơn là căn cứ cách mạng quan trọng nên hoạt động sản xuất của làng nghề nhiều lần bị gián đoạn. Sau năm 1975, nghề đá dần khôi phục nhưng lại đứng trước bài toán bảo vệ cảnh quan thiên nhiên khi nguồn đá tại chỗ cạn kiệt.</p>
   <p>Để bảo tồn nguyên vẹn danh thắng quốc gia đặc biệt Ngũ Hành Sơn, chính quyền thành phố Đà Nẵng đã ban hành lệnh <strong>cấm khai thác đá tại chỗ</strong> từ cuối thập niên 1990. Vượt qua thử thách này, các nghệ nhân Non Nước đã chủ động nhập nguồn đá nguyên liệu chất lượng cao từ các tỉnh khác (như Thanh Hóa, Nghệ An, Yên Bái, Bình Định...) và cả đá nhập khẩu để tiếp tục duy trì và phát triển nghề.</p>
 
-  <!-- 4. Hội nhập quốc tế và Vinh danh Di sản -->
   <h3>4. Quy hoạch làng nghề, Hội nhập quốc tế và Vinh danh Di sản (Từ năm 2000 – Nay)</h3>
   <p>Nhằm giải quyết bài toán ô nhiễm tiếng ồn, bụi đá trong khu dân cư và gắn phát triển làng nghề với du lịch, thành phố Đà Nẵng đã quy hoạch khu sản xuất tập trung cho làng đá Non Nước. Các nghệ nhân kết hợp khéo léo giữa kỹ thuật chạm khắc thủ công truyền thống với máy móc hiện đại (máy cắt, máy mài kim cương) để chế tác những tác phẩm có kích thước khổng lồ và độ tinh xảo cực cao.</p>
   <ul>
@@ -77,7 +65,6 @@
   <p>Ngày nay, làng đá mỹ nghệ Non Nước là điểm dừng chân không thể thiếu của du khách khi đến Đà Nẵng, với hàng trăm cơ sở sản xuất xuất khẩu sản phẩm sang nhiều thị trường lớn như Mỹ, Nhật Bản, Hàn Quốc, Châu Âu và Đài Loan.</p>
 </section>
 
-        <!-- MỤC QUY TRÌNH ĐIÊU KHẮC ĐÁ MỸ NGHỆ NON NƯỚC -->
 <section class="quy-trinh-non-nuoc">
   <h2>Quy trình chế tác đá mỹ nghệ truyền thống Non Nước</h2>
   <ol class="cac-buoc">
@@ -120,7 +107,6 @@
   </ol>
 </section>
 
-       <!-- MỤC SẢN PHẨM TIÊU BIỂU VÀ DÒNG CHẾ TÁC ĐÁ MỸ NGHỆ NON NƯỚC -->
 <section class="san-pham-men-section">
   
   <!-- 1. Sản phẩm tiêu biểu -->
@@ -153,7 +139,6 @@
 
   </div>
 
-  <!-- 2. Các dòng chất liệu &amp; phong cách độc đáo -->
   <h2>Các dòng chất liệu và chế tác làm nên thương hiệu</h2>
   <div class="card-grid">
 
@@ -185,11 +170,10 @@
 
 </section>
 
-        <a href="lang-nghe.html" class="btn-xem">Quay lại danh sách làng nghề</a>
+        <a href="lang-nghe.php" class="btn-xem">Quay lại danh sách làng nghề</a>
 
     </main>
 
-    <!-- FOOTER: giống nhau ở mọi trang -->
     <footer>
         <p>&copy; 2026 - Đồ án cơ sở ngành | Sinh viên thực hiện: Nguyễn Minh Khang</p>
     </footer>

@@ -1,36 +1,30 @@
 <!DOCTYPE html>
 <html lang="vi">
 <head>
-    <!-- Khai báo bảng mã tiếng Việt UTF-8 để không bị lỗi chữ -->
     <meta charset="UTF-8">
 
-    <!-- Giúp giao diện co giãn tốt trên điện thoại (Responsive) -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <!-- Tiêu đề hiển thị trên tab trình duyệt -->
     <title>Làng Mộc Kim Bồng - Làng Nghề Việt</title>
 
-    <!-- Phông chữ Google Fonts (có hỗ trợ tiếng Việt): Lora cho tiêu đề, Be Vietnam Pro cho nội dung -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600&family=Lora:wght@600;700&display=swap" rel="stylesheet">
 
-    <!-- Tất cả các trang dùng chung một file CSS -->
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <!-- HEADER: giống nhau ở mọi trang. Trang chi tiết làng nghề vẫn tô sáng mục "Danh Sách Làng Nghề" -->
     <header>
         <div class="logo">
             <h2>Làng Nghề Việt</h2>
         </div>
         <nav>
             <ul>
-                <li><a href="index.html">Trang Chủ</a></li>
-                <li><a href="lang-nghe.html" class="active">Danh Sách Làng Nghề</a></li>
-                <li><a href="san-pham.html">Sản Phẩm Nổi Bật</a></li>
-                <li><a href="lien-he.html">Liên Hệ</a></li>
+                <li><a href="index.php">Trang Chủ</a></li>
+                <li><a href="lang-nghe.php" class="active">Danh Sách Làng Nghề</a></li>
+                <li><a href="san-pham.php">Sản Phẩm Nổi Bật</a></li>
+<li><a href="lien-he.php">Liên Hệ</a></li>
             </ul>
         </nav>
     </header>
@@ -45,30 +39,23 @@
 
     <main class="container chi-tiet">
 
-        <!-- LƯU Ý: chỗ nào bôi vàng (thẻ <mark>) là chỗ CHƯA ĐIỀN. Điền xong thì xóa thẻ <mark> và dấu [ ]. -->
 
-        <!-- Ảnh lớn đầu trang (CSS tự cắt về khung 16:8) -->
         <img class="anh-chi-tiet" src="images/langmockimbong.jpg" alt="Làng Mộc Kim Bồng">
 
-        <!-- MỤC LỊCH SỬ LÀNG MỘC KIM BỒNG -->
 <section class="lich-su-kim-bong">
   <h2>Lịch sử hình thành và phát triển Làng mộc Kim Bồng</h2>
 
-  <!-- 1. Khởi nguồn và Tổ nghề -->
   <h3>1. Khởi nguồn bên sông Thu Bồn và Sự giao thoa văn hóa (Cuối thế kỷ XV – Thế kỷ XVI)</h3>
   <p>Làng mộc Kim Bồng thuộc xã Cẩm Kim, thành phố Hội An, tỉnh Quảng Nam, nằm bên bờ hữu ngạn hạ lưu sông Thu Bồn, đối diện trực tiếp với khu phố cổ Hội An. Nghề mộc tại đây hình thành từ khoảng <strong>cuối thế kỷ XV – đầu thế kỷ XVI</strong> bởi những lưu dân người Việt từ vùng Thanh – Nghệ – Tĩnh theo bước chân mở cõi vào phương Nam lập nghiệp.</p>
   <p>Nhờ vị trí nằm sát thương cảng quốc tế Hội An sầm uất vào thế kỷ XVI – XVII, những người thợ mộc Kim Bồng đã sớm tiếp thu tinh hoa kỹ thuật chạm khắc của nhiều nền văn hóa (Việt, Chăm, Hoa, Nhật Bản) để sáng tạo nên phong cách mộc vừa vững chãi, tinh tế vừa mang đậm bản sắc xứ Quảng.</p>
 
-  <!-- 2. Thời kỳ hưng thịnh và Phục vụ Triều Nguyễn -->
   <h3>2. Đỉnh cao nghề đóng thuyền, Kiến trúc phố cổ và Phục vụ Kinh đô Huế (Thế kỷ XVII – XIX)</h3>
   <p>Vào thời kỳ hoàng kim của thương cảng Hội An và dưới triều đại nhà Nguyễn, nghề mộc Kim Bồng phát triển rực rỡ với ba nhóm nghề chuyên biệt: <strong>mộc xây dựng kiến trúc</strong>, <strong>mộc đóng sửa tàu thuyền</strong> và <strong>mộc dân dụng – mỹ nghệ</strong>. Gần như toàn bộ các công trình kiến trúc gỗ nổi tiếng tại phố cổ Hội An (nhà cổ Tấn Ký, Phùng Hưng, hội quán, đình chùa...) và các đội thuyền buôn vượt biển đều do bàn tay thợ Kim Bồng chế tác.</p>
   <p>Tiếng tăm của thợ mộc Kim Bồng vang xa đến mức triều đình nhà Nguyễn đã nhiều lần triệu tập các hiệp thợ giỏi của làng ra Kinh đô Huế để tham gia xây dựng, chạm trổ cung điện, lăng tẩm, đền đài và đúc các tác phẩm nghệ thuật cung đình.</p>
 
-  <!-- 3. Thăng trầm và Bảo tồn di sản -->
   <h3>3. Thăng trầm lịch sử và Hồi sinh cùng Di sản Hội An (Thế kỷ XX – Đầu thế kỷ XXI)</h3>
   <p>Trải qua biến thiên lịch sử, chiến tranh và sự suy giảm của giao thương đường thủy, nghề mộc Kim Bồng từng có giai đoạn trầm lắng. Bước ngoặt hồi sinh mạnh mẽ diễn ra từ năm 1999, khi Đô thị cổ Hội An được UNESCO công nhận là Di sản Văn hóa Thế giới. Nhu cầu trùng tu các di tích nhà cổ và phát triển du lịch văn hóa đã mở ra cơ hội lớn để các nghệ nhân Kim Bồng khôi phục lại những kỹ thuật chạm khắc cổ truyền.</p>
 
-  <!-- 4. Phát triển bền vững và Vinh danh Di sản -->
   <h3>4. Làng nghề sinh thái và Vinh danh Di sản Quốc gia (Từ năm 2016 – Nay)</h3>
   <p>Ngày nay, các nghệ nhân Kim Bồng (tiêu biểu như Nghệ nhân Nhân dân Huỳnh Ri, nghệ nhân Trương Văn Cư...) không chỉ giữ gìn nghề mộc kiến trúc và đóng ghe bầu truyền thống mà còn sáng tạo nhiều dòng sản phẩm lưu niệm mỹ nghệ tinh xảo phục vụ du khách quốc tế.</p>
   <ul>
@@ -130,7 +117,6 @@
         <!-- MỤC SẢN PHẨM TIÊU BIỂU VÀ DÒNG CHẾ TÁC MỘC KIM BỒNG -->
 <section class="san-pham-men-section">
   
-  <!-- 1. Sản phẩm tiêu biểu -->
   <h2>Sản phẩm tiêu biểu</h2>
   <div class="card-grid">
     
@@ -160,7 +146,6 @@
 
   </div>
 
-  <!-- 2. Các dòng kỹ thuật độc đáo -->
   <h2>Các kỹ thuật chế tác làm nên thương hiệu</h2>
   <div class="card-grid">
 
@@ -192,11 +177,10 @@
 
 </section>
 
-        <a href="lang-nghe.html" class="btn-xem">Quay lại danh sách làng nghề</a>
+        <a href="lang-nghe.php" class="btn-xem">Quay lại danh sách làng nghề</a>
 
     </main>
 
-    <!-- FOOTER: giống nhau ở mọi trang -->
     <footer>
         <p>&copy; 2026 - Đồ án cơ sở ngành | Sinh viên thực hiện: Nguyễn Minh Khang</p>
     </footer>

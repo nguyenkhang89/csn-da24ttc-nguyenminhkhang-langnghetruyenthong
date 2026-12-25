@@ -1,52 +1,44 @@
 <!DOCTYPE html>
 <html lang="vi">
 <head>
-    <!-- Khai báo bảng mã tiếng Việt UTF-8 để không bị lỗi chữ -->
     <meta charset="UTF-8">
 
-    <!-- Giúp giao diện co giãn tốt trên điện thoại (Responsive) -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <!-- Tiêu đề hiển thị trên tab trình duyệt -->
     <title>Làng Nghề Truyền Thống Việt Nam</title>
 
-    <!-- Phông chữ Google Fonts (có hỗ trợ tiếng Việt): Lora cho tiêu đề, Be Vietnam Pro cho nội dung -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600&family=Lora:wght@600;700&display=swap" rel="stylesheet">
 
-    <!-- Tất cả các trang dùng chung một file CSS -->
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <!-- HEADER: giống nhau ở mọi trang, chỉ khác trang nào có class="active" -->
     <header>
         <div class="logo">
             <h2>Làng Nghề Việt</h2>
         </div>
         <nav>
             <ul>
-                <li><a href="index.html" class="active">Trang Chủ</a></li>
-                <li><a href="lang-nghe.html">Danh Sách Làng Nghề</a></li>
-                <li><a href="san-pham.html">Sản Phẩm Nổi Bật</a></li>
-                <li><a href="lien-he.html">Liên Hệ</a></li>
+                <li><a href="index.php" class="active">Trang Chủ</a></li>
+                <li><a href="lang-nghe.php">Danh Sách Làng Nghề</a></li>
+                <li><a href="san-pham.php">Sản Phẩm Nổi Bật</a></li>
+                <li><a href="lien-he.php">Liên Hệ</a></li>
             </ul>
         </nav>
     </header>
 
-    <!-- BANNER: khung giới thiệu chính -->
     <section class="banner banner-anh">
         <div class="banner-content">
             <h1>Khám Phá Làng Nghề Truyền Thống Việt Nam</h1>
             <p>Nơi lưu giữ hồn văn hóa và tinh hoa thủ công lâu đời của dân tộc.</p>
-            <a href="lang-nghe.html" class="btn-xem">Khám Phá Ngay</a>
+            <a href="lang-nghe.php" class="btn-xem">Khám Phá Ngay</a>
         </div>
     </section>
 
     <main>
 
-        <!-- GIỚI THIỆU CHUNG -->
         <section class="container gioi-thieu">
             <h2 class="section-title">Giới Thiệu</h2>
             <p>
@@ -56,13 +48,12 @@
             </p>
         </section>
 
-        <!-- LÀNG NGHỀ TIÊU BIỂU: ảnh + tên, bấm vào để xem chi tiết -->
         <section class="container">
             <h2 class="section-title">Làng Nghề Tiêu Biểu</h2>
 
             <div class="grid-langnghe">
 
-                <a href="bat-trang.html" class="card">
+                <a href="bat-trang.php" class="card">
                     <img src="images/langgombattrang.webp" alt="Làng Gốm Bát Tràng" loading="lazy">
                     <div class="card-body">
                         <h3>Làng Gốm Bát Tràng</h3>
@@ -70,7 +61,7 @@
                     </div>
                 </a>
 
-                <a href="van-phuc.html" class="card">
+                <a href="van-phuc.php" class="card">
                     <img src="images/langluavanphuc.webp" alt="Làng Lụa Vạn Phúc" loading="lazy">
                     <div class="card-body">
                         <h3>Làng Lụa Vạn Phúc</h3>
@@ -78,7 +69,7 @@
                     </div>
                 </a>
 
-                <a href="dong-ho.html" class="card">
+                <a href="dong-ho.php" class="card">
                     <img src="images/langtranhdongho.jpg" alt="Làng Tranh Đông Hồ" loading="lazy">
                     <div class="card-body">
                         <h3>Làng Tranh Đông Hồ</h3>
@@ -86,7 +77,7 @@
                     </div>
                 </a>
 
-                <a href="dai-bai.html" class="card">
+                <a href="dai-bai.php" class="card">
                     <img src="images/langducdongdaibai.jpg" alt="Làng Đúc Đồng Đại Bái" loading="lazy">
                     <div class="card-body">
                         <h3>Làng Đúc Đồng Đại Bái</h3>
@@ -94,7 +85,7 @@
                     </div>
                 </a>
 
-                <a href="tho-cam.html" class="card">
+                <a href="tho-cam.php" class="card">
                     <img src="images/langdetthocam.webp" alt="Làng Dệt Thổ Cẩm" loading="lazy">
                     <div class="card-body">
                         <h3>Làng Dệt Thổ Cẩm</h3>
@@ -102,7 +93,7 @@
                     </div>
                 </a>
 
-                <a href="may-tre.html" class="card">
+                <a href="may-tre.php" class="card">
                     <img src="images/langmaytredan.jpg" alt="Làng Mây Tre Đan" loading="lazy">
                     <div class="card-body">
                         <h3>Làng Mây Tre Đan</h3>
@@ -112,7 +103,7 @@
 
             </div>
 
-            <p class="nut-giua"><a href="lang-nghe.html" class="btn-xem">Xem tất cả làng nghề</a></p>
+            <p class="nut-giua"><a href="lang-nghe.php" class="btn-xem">Xem tất cả làng nghề</a></p>
         </section>
 
         <!-- LỐI TẮT SANG CÁC TRANG KHÁC: cả khối card là một liên kết -->
@@ -122,21 +113,21 @@
 
                 <div class="grid-langnghe">
 
-                    <a href="lang-nghe.html" class="card">
+                    <a href="lang-nghe.php" class="card">
                         <div class="card-body">
                             <h3>Danh Sách Làng Nghề</h3>
                             <p>Xem các làng nghề tiêu biểu và nghề thủ công của từng nơi.</p>
                         </div>
                     </a>
 
-                    <a href="san-pham.html" class="card">
+                    <a href="san-pham.php" class="card">
                         <div class="card-body">
                             <h3>Sản Phẩm Nổi Bật</h3>
                             <p>Những sản phẩm thủ công làm nên tên tuổi của các làng nghề.</p>
                         </div>
                     </a>
 
-                    <a href="lien-he.html" class="card">
+                    <a href="lien-he.php" class="card">
                         <div class="card-body">
                             <h3>Liên Hệ</h3>
                             <p>Thông tin sinh viên thực hiện và cách liên lạc.</p>
@@ -149,7 +140,6 @@
 
     </main>
 
-    <!-- FOOTER: giống nhau ở mọi trang -->
     <footer>
         <p>&copy; 2026 - Đồ án cơ sở ngành | Sinh viên thực hiện: Nguyễn Minh Khang</p>
     </footer>

@@ -1,36 +1,30 @@
 <!DOCTYPE html>
 <html lang="vi">
 <head>
-    <!-- Khai báo bảng mã tiếng Việt UTF-8 để không bị lỗi chữ -->
     <meta charset="UTF-8">
 
-    <!-- Giúp giao diện co giãn tốt trên điện thoại (Responsive) -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <!-- Tiêu đề hiển thị trên tab trình duyệt -->
     <title>Sản Phẩm Nổi Bật - Làng Nghề Việt</title>
 
-    <!-- Phông chữ Google Fonts (có hỗ trợ tiếng Việt): Lora cho tiêu đề, Be Vietnam Pro cho nội dung -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600&family=Lora:wght@600;700&display=swap" rel="stylesheet">
 
-    <!-- Tất cả các trang dùng chung một file CSS -->
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <!-- HEADER: giống nhau ở mọi trang, chỉ khác trang nào có class="active" -->
     <header>
         <div class="logo">
             <h2>Làng Nghề Việt</h2>
         </div>
         <nav>
             <ul>
-                <li><a href="index.html">Trang Chủ</a></li>
-                <li><a href="lang-nghe.html">Danh Sách Làng Nghề</a></li>
-                <li><a href="san-pham.html" class="active">Sản Phẩm Nổi Bật</a></li>
-                <li><a href="lien-he.html">Liên Hệ</a></li>
+                <li><a href="index.php">Trang Chủ</a></li>
+                <li><a href="lang-nghe.php">Danh Sách Làng Nghề</a></li>
+                <li><a href="san-pham.php" class="active">Sản Phẩm Nổi Bật</a></li>
+                <li><a href="lien-he.php">Liên Hệ</a></li>
             </ul>
         </nav>
     </header>
@@ -50,7 +44,7 @@
                  Làng nghề mới trùng loại sản phẩm thì thêm vào trang loại đó, không cần tạo card mới.
                  Loại sản phẩm hoàn toàn mới: copy một trang san-pham-xxx.html và một card ở đây. -->
 
-            <a href="san-pham-gom.html" class="card">
+            <a href="san-pham-gom.php" class="card">
                 <img src="images/GomBatTrang/gommenlam.jpg" alt="Gốm sứ" loading="lazy">
                 <div class="card-body">
                     <h3>Gốm sứ</h3>
@@ -59,7 +53,7 @@
                 </div>
             </a>
 
-            <a href="san-pham-lua.html" class="card">
+            <a href="san-pham-lua.php" class="card">
                 <img src="images/LuaVanPhuc/khanlua.jpg" alt="Lụa và tơ tằm" loading="lazy">
                 <div class="card-body">
                     <h3>Lụa và tơ tằm</h3>
@@ -68,7 +62,7 @@
                 </div>
             </a>
 
-            <a href="san-pham-tranh.html" class="card">
+            <a href="san-pham-tranh.php" class="card">
                 <img src="images/LangTranhDongHo/vinhhoaphuquy.webp" alt="Tranh dân gian" loading="lazy">
                 <div class="card-body">
                     <h3>Tranh dân gian</h3>
@@ -77,7 +71,7 @@
                 </div>
             </a>
 
-            <a href="san-pham-dong.html" class="card">
+            <a href="san-pham-dong.php" class="card">
                 <img src="images/DucDongDaiBai/dingdongtamkhao.jpeg" alt="Đồ đồng" loading="lazy">
                 <div class="card-body">
                     <h3>Đồ đồng</h3>
@@ -86,7 +80,7 @@
                 </div>
             </a>
 
-            <a href="san-pham-tho-cam.html" class="card">
+            <a href="san-pham-tho-cam.php" class="card">
                 <img src="images/DetThoCam/trang-phuc-truyen-thong-cham.jpeg" alt="Thổ cẩm" loading="lazy">
                 <div class="card-body">
                     <h3>Thổ cẩm</h3>
@@ -95,7 +89,7 @@
                 </div>
             </a>
 
-            <a href="san-pham-may-tre.html" class="card">
+            <a href="san-pham-may-tre.php" class="card">
                 <img src="images/MayTre/noi-that-may-tre-phu-vinh.jpg" alt="Mây tre đan" loading="lazy">
                 <div class="card-body">
                     <h3>Mây tre đan</h3>
@@ -104,7 +98,7 @@
                 </div>
             </a>
 
-            <a href="san-pham-da.html" class="card">
+            <a href="san-pham-da.php" class="card">
                 <img src="images/DaMyNgheNonNuoc/linh-vat-phong-thuy-da.jpeg" alt="Đá mỹ nghệ" loading="lazy">
                 <div class="card-body">
                     <h3>Đá mỹ nghệ</h3>
@@ -113,7 +107,7 @@
                 </div>
             </a>
 
-            <a href="san-pham-son-mai.html" class="card">
+            <a href="san-pham-son-mai.php" class="card">
                 <img src="images/LangSonMaiHaThai/binh-hoa-bat-dia-son-mai.jpg" alt="Sơn mài" loading="lazy">
                 <div class="card-body">
                     <h3>Sơn mài</h3>
@@ -122,7 +116,7 @@
                 </div>
             </a>
 
-            <a href="san-pham-go.html" class="card">
+            <a href="san-pham-go.php" class="card">
                 <img src="images/GoMyNgheDongKy/ban-ghe-phong-khach-dong-ky.jpg" alt="Gỗ mỹ nghệ" loading="lazy">
                 <div class="card-body">
                     <h3>Gỗ mỹ nghệ</h3>
@@ -131,7 +125,7 @@
                 </div>
             </a>
 
-            <a href="san-pham-non.html" class="card">
+            <a href="san-pham-non.php" class="card">
                 <img src="images/LangNonChuong/nonlatruyenthong.jpeg" alt="Nón lá" loading="lazy">
                 <div class="card-body">
                     <h3>Nón lá</h3>
@@ -140,7 +134,7 @@
                 </div>
             </a>
 
-            <a href="san-pham-trong.html" class="card">
+            <a href="san-pham-trong.php" class="card">
                 <img src="images/LangTrongDoiTam/trong-hoi-trong-dinh-chua-doi-tam.jpg" alt="Trống" loading="lazy">
                 <div class="card-body">
                     <h3>Trống</h3>
@@ -152,7 +146,6 @@
         </div>
     </main>
 
-    <!-- FOOTER: giống nhau ở mọi trang -->
     <footer>
         <p>&copy; 2026 - Đồ án cơ sở ngành | Sinh viên thực hiện: Nguyễn Minh Khang</p>
     </footer>

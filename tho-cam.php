@@ -1,41 +1,34 @@
 <!DOCTYPE html>
 <html lang="vi">
 <head>
-    <!-- Khai báo bảng mã tiếng Việt UTF-8 để không bị lỗi chữ -->
     <meta charset="UTF-8">
 
-    <!-- Giúp giao diện co giãn tốt trên điện thoại (Responsive) -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <!-- Tiêu đề hiển thị trên tab trình duyệt -->
     <title>Làng Dệt Thổ Cẩm - Làng Nghề Việt</title>
 
-    <!-- Phông chữ Google Fonts (có hỗ trợ tiếng Việt): Lora cho tiêu đề, Be Vietnam Pro cho nội dung -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600&family=Lora:wght@600;700&display=swap" rel="stylesheet">
 
-    <!-- Tất cả các trang dùng chung một file CSS -->
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <!-- HEADER: giống nhau ở mọi trang. Trang chi tiết làng nghề vẫn tô sáng mục "Danh Sách Làng Nghề" -->
     <header>
         <div class="logo">
             <h2>Làng Nghề Việt</h2>
         </div>
         <nav>
             <ul>
-                <li><a href="index.html">Trang Chủ</a></li>
-                <li><a href="lang-nghe.html" class="active">Danh Sách Làng Nghề</a></li>
-                <li><a href="san-pham.html">Sản Phẩm Nổi Bật</a></li>
-                <li><a href="lien-he.html">Liên Hệ</a></li>
+                <li><a href="index.php">Trang Chủ</a></li>
+                <li><a href="lang-nghe.php" class="active">Danh Sách Làng Nghề</a></li>
+                <li><a href="san-pham.php">Sản Phẩm Nổi Bật</a></li>
+<li><a href="lien-he.php">Liên Hệ</a></li>
             </ul>
         </nav>
     </header>
 
-    <!-- Dải tiêu đề của trang -->
     <section class="banner tieu-de-trang">
         <div class="banner-content">
             <h1>Làng Dệt Thổ Cẩm</h1>
@@ -45,28 +38,23 @@
 
     <main class="container chi-tiet">
 
-        <!-- Ảnh lớn đầu trang (CSS tự cắt về khung 16:8) -->
         <img class="anh-chi-tiet" src="images/langdetthocam.webp" alt="Làng dệt thổ cẩm">
 
         <!-- MỤC LỊCH SỬ LÀNG DỆT THỔ CẨM MỸ NGHIỆP -->
 <section class="lich-su-tho-cam">
   <h2>Lịch sử hình thành và phát triển Làng dệt thổ cẩm Mỹ Nghiệp</h2>
 
-  <!-- 1. Khởi nguồn và Tổ nghề -->
   <h3>1. Khởi nguồn truyền thuyết và Công đức Bà Tổ nghề (Thế kỷ XVII)</h3>
   <p>Làng dệt thổ cẩm Mỹ Nghiệp nằm tại thị trấn Phước Dân, huyện Ninh Phước, tỉnh Ninh Thuận (tên gọi tiếng Chăm cổ là <strong>Palai Caklaing</strong>). Đây là một trong những làng nghề dệt thủ công cổ xưa nhất Đông Nam Á, gắn liền với nền văn hóa Chămpa rực rỡ.</p>
   <p>Theo truyền thuyết của đồng bào Chăm, nghề dệt tại Mỹ Nghiệp được truyền dạy từ thế kỷ XVII bởi <strong>Bà Chúa xứ Pô Inư Nagar</strong> (người Chăm tôn kính gọi là Mẹ Xứ Sở). Bà đã dạy người dân cách trồng bông, kéo sợi, nhuộm màu tự nhiên từ cây rừng và dệt nên những tấm vải thổ cẩm đầu tiên. Hằng năm, người dân trong làng đều tổ chức lễ cúng trang trọng để tưởng nhớ công ơn của Bà.</p>
 
-  <!-- 2. Thời kỳ phát triển và Bản sắc văn hóa -->
   <h3>2. Đỉnh cao kỹ thuật dệt thủ công và Bản sắc văn hóa (Thế kỷ XVIII – Đầu thế kỷ XX)</h3>
   <p>Trong suốt nhiều thế kỷ, nghề dệt thổ cẩm không chỉ là sinh kế mà còn là thước đo phẩm hạnh, sự khéo léo của người phụ nữ Chăm trước khi lập gia đình. Sản phẩm của làng Mỹ Nghiệp nổi tiếng khắp vùng Duyên hải Nam Trung Bộ và Tây Nguyên nhờ kỹ thuật dệt trên khung cửi dài thủ công (khung dệt không có bàn đạp), đòi hỏi sự phối hợp nhịp nhàng giữa tay và chân của người thợ.</p>
   <p>Các hoa văn trên thổ cẩm Mỹ Nghiệp mang đậm triết lý nhân sinh và tín ngưỡng Chămpa như: hoa văn chân chó, con rồng, thần Siva, cây thốt nốt, sóng nước... được lưu truyền qua nhiều thế hệ bằng trí nhớ chứ không qua bản vẽ giấy.</p>
 
-  <!-- 3. Thăng trầm và Thách thức -->
   <h3>3. Thăng trầm trước làn sóng công nghiệp hóa (Cuối thế kỷ XX)</h3>
   <p>Sau năm 1975 và đặc biệt là giai đoạn những năm 1990, sự xuất hiện của các loại vải dệt công nghiệp giá rẻ, mẫu mã đa dạng đã khiến thổ cẩm truyền thống gặp nhiều khó khăn. Quá trình dệt thủ công mất nhiều thời gian (một tấm vải đẹp có thể mất hàng tuần đến hàng tháng để hoàn thành) khiến giá thành cao, khó cạnh tranh. Nhiều khung cửi trong làng bị xếp xó, thế hệ trẻ ít mặn mà với nghề truyền thống.</p>
 
-  <!-- 4. Phục hưng và Vinh danh Di sản -->
   <h3>4. Phục hưng, Sáng tạo và Vinh danh Di sản (Từ những năm 2000 – Nay)</h3>
   <p>Trước nguy cơ mai một, chính quyền địa phương cùng các nghệ nhân tâm huyết (tiêu biểu như nghệ nhân Thuận Thị Trụ) đã thành lập các hợp tác xã, tổ chức lớp truyền nghề cho thế hệ trẻ và cải tiến mẫu mã sản phẩm (kết hợp dệt truyền thống với may túi xách, ví, khăn choàng, trang phục cách tân) để phù hợp với thị hiếu du khách.</p>
   <ul>
@@ -127,7 +115,6 @@
 <!-- MỤC SẢN PHẨM TIÊU BIỂU VÀ HOA VĂN ĐẶC TRƯNG THỔ CẨM MỸ NGHIỆP -->
 <section class="san-pham-men-section">
   
-  <!-- 1. Sản phẩm tiêu biểu -->
   <h2>Sản phẩm tiêu biểu</h2>
   <div class="card-grid">
     
@@ -157,7 +144,6 @@
 
   </div>
 
-  <!-- 2. Các dòng hoa văn độc đáo -->
   <h2>Các dòng hoa văn cổ làm nên thương hiệu</h2>
   <div class="card-grid">
 
@@ -189,11 +175,10 @@
 
 </section>
 
-        <a href="lang-nghe.html" class="btn-xem">Quay lại danh sách làng nghề</a>
+        <a href="lang-nghe.php" class="btn-xem">Quay lại danh sách làng nghề</a>
 
     </main>
 
-    <!-- FOOTER: giống nhau ở mọi trang -->
     <footer>
         <p>&copy; 2026 - Đồ án cơ sở ngành | Sinh viên thực hiện: Nguyễn Minh Khang</p>
     </footer>

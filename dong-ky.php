@@ -1,41 +1,34 @@
 <!DOCTYPE html>
 <html lang="vi">
 <head>
-    <!-- Khai báo bảng mã tiếng Việt UTF-8 để không bị lỗi chữ -->
     <meta charset="UTF-8">
 
-    <!-- Giúp giao diện co giãn tốt trên điện thoại (Responsive) -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <!-- Tiêu đề hiển thị trên tab trình duyệt -->
     <title>Làng Gỗ Mỹ Nghệ Đồng Kỵ - Làng Nghề Việt</title>
 
-    <!-- Phông chữ Google Fonts (có hỗ trợ tiếng Việt): Lora cho tiêu đề, Be Vietnam Pro cho nội dung -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600&family=Lora:wght@600;700&display=swap" rel="stylesheet">
 
-    <!-- Tất cả các trang dùng chung một file CSS -->
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <!-- HEADER: giống nhau ở mọi trang. Trang chi tiết làng nghề vẫn tô sáng mục "Danh Sách Làng Nghề" -->
     <header>
         <div class="logo">
             <h2>Làng Nghề Việt</h2>
         </div>
         <nav>
             <ul>
-                <li><a href="index.html">Trang Chủ</a></li>
-                <li><a href="lang-nghe.html" class="active">Danh Sách Làng Nghề</a></li>
-                <li><a href="san-pham.html">Sản Phẩm Nổi Bật</a></li>
-                <li><a href="lien-he.html">Liên Hệ</a></li>
+                <li><a href="index.php">Trang Chủ</a></li>
+                <li><a href="lang-nghe.php" class="active">Danh Sách Làng Nghề</a></li>
+                <li><a href="san-pham.php">Sản Phẩm Nổi Bật</a></li>
+<li><a href="lien-he.php">Liên Hệ</a></li>
             </ul>
         </nav>
     </header>
 
-    <!-- Dải tiêu đề của trang -->
     <section class="banner tieu-de-trang">
         <div class="banner-content">
             <h1>Làng Gỗ Mỹ Nghệ Đồng Kỵ</h1>
@@ -45,31 +38,25 @@
 
     <main class="container chi-tiet">
 
-        <!-- LƯU Ý: chỗ nào bôi vàng (thẻ <mark>) là chỗ CHƯA ĐIỀN. Điền xong thì xóa thẻ <mark> và dấu [ ]. -->
 
-        <!-- Ảnh lớn đầu trang (CSS tự cắt về khung 16:8) -->
         <img class="anh-chi-tiet" src="images/gomynghedongky.jpg" alt="Làng Gỗ Mỹ Nghệ Đồng Kỵ">
 
         <!-- MỤC LỊCH SỬ LÀNG GỖ MỸ NGHỆ ĐỒNG KỴ -->
 <section class="lich-su-dong-ky">
   <h2>Lịch sử hình thành và phát triển Làng gỗ mỹ nghệ Đồng Kỵ</h2>
 
-  <!-- 1. Khởi nguồn và Lịch sử lâu đời -->
   <h3>1. Khởi nguồn nghề mộc truyền thống và Địa linh nhân kiệt (Thế kỷ XVI – XVII)</h3>
   <p>Làng gỗ mỹ nghệ Đồng Kỵ thuộc phường Đồng Kỵ, thành phố Từ Sơn, tỉnh Bắc Ninh (xưa kia có tên nôm là <strong>làng Cời</strong>). Nằm trong vùng văn hóa Kinh Bắc cổ kính, Đồng Kỵ từ lâu đã nổi tiếng là vùng đất hiếu học, thượng võ (gắn liền với lễ hội rước pháo Đồng Kỵ độc đáo) và có truyền thống làm nghề mộc lâu đời.</p>
   <p>Theo sử sách và các bậc cao niên trong làng truyền lại, nghề mộc tại Đồng Kỵ đã xuất hiện từ khoảng <strong>thế kỷ XVI – XVII</strong>. Ban đầu, người dân trong làng chủ yếu làm nghề mộc dân dụng (dựng nhà gỗ kẻ truyền, làm đình chùa) và đóng các vật dụng thiết yếu phục vụ đời sống như giường, tủ, bàn ghế đơn giản, cày bừa... Nhờ tính cần cù, tỉ mỉ, những người thợ mộc làng Cời đã sớm khẳng định được tay nghề vững vàng khắp vùng Kinh Bắc.</p>
 
-  <!-- 2. Bước ngoặt chuyển sang gỗ mỹ nghệ cao cấp -->
   <h3>2. Bước ngoặt chuyển sang chạm khắc gỗ mỹ nghệ cao cấp (Thế kỷ XIX – Đầu thế kỷ XX)</h3>
   <p>Đến thời nhà Nguyễn (thế kỷ XIX), cùng với sự phát triển giao thương sầm uất của vùng Bắc Ninh – Thăng Long, thợ mộc Đồng Kỵ bắt đầu chuyển hướng mạnh mẽ từ mộc gia dụng sang <strong>chạm khắc gỗ mỹ nghệ tinh xảo</strong>. Các nghệ nhân sử dụng những loại gỗ quý hiếm như gỗ gụ, gỗ trắc, gỗ hương, gỗ mun để chế tác sập gụ, tủ chè, hoành phi, câu đối và đồ thờ cúng.</p>
   <p>Nhiều hiệp thợ giỏi của Đồng Kỵ được mời đi xây dựng, trùng tu các công trình kiến trúc lớn, đình chùa và dinh thự của giới quan lại, thương nhân giàu có tại Hà Nội, Hải Phòng và Kinh đô Huế. Kỹ thuật chạm lộng, chạm nổi, đục kênh bong của nghệ nhân Đồng Kỵ đạt đến độ tinh vi bậc nhất.</p>
 
-  <!-- 3. Thời kỳ Hợp tác xã và Thăng trầm -->
   <h3>3. Thời kỳ Hợp tác xã và Chuyển mình sau Đổi mới (Giữa – Cuối thế kỷ XX)</h3>
   <p>Trong giai đoạn kháng chiến và thời kỳ bao cấp, nghề mộc Đồng Kỵ tổ chức sản xuất theo mô hình Hợp tác xã, chủ yếu làm đồ mộc phục vụ nhu cầu nội địa và xuất khẩu một phần sang các nước xã hội chủ nghĩa. Tuy nhiên, do cơ chế quản lý tập trung và nguồn gỗ bị kiểm soát chặt chẽ, quy mô sản xuất thời kỳ này còn nhiều hạn chế.</p>
   <p>Bước ngoặt bùng nổ thực sự diễn ra từ sau chính sách <strong>Đổi mới (1986)</strong> và đặc biệt là thập niên 1990. Người dân Đồng Kỵ nhanh nhạy nắm bắt cơ chế thị trường, mạnh dạn đầu tư mở xưởng sản xuất tư nhân, chủ động nhập khẩu gỗ quý từ Lào, Campuchia, Nam Phi... để mở rộng quy mô sản xuất.</p>
 
-  <!-- 4. Phục hưng, Hội nhập quốc tế và Vinh danh Di sản -->
   <h3>4. Trung tâm đồ gỗ mỹ nghệ hàng đầu và Vinh danh Di sản (Từ năm 2000 – Nay)</h3>
   <p>Ngày nay, Đồng Kỵ đã vươn lên trở thành một trong những trung tâm sản xuất và giao thương đồ gỗ mỹ nghệ lớn nhất cả nước. Các nghệ nhân kết hợp nhuần nhuyễn giữa đôi bàn tay chạm khắc thủ công truyền thống với máy móc hiện đại (máy CNC đục khắc, máy sấy gỗ công nghiệp) để tạo ra những bộ bàn ghế, tượng gỗ có giá trị kinh tế và nghệ thuật cực cao.</p>
   <ul>
@@ -132,7 +119,6 @@
       <!-- MỤC SẢN PHẨM TIÊU BIỂU VÀ KỸ THUẬT CHẾ TÁC GỖ MỸ NGHỆ ĐỒNG KỴ -->
 <section class="san-pham-men-section">
   
-  <!-- 1. Sản phẩm tiêu biểu -->
   <h2>Sản phẩm tiêu biểu</h2>
   <div class="card-grid">
     
@@ -162,7 +148,6 @@
 
   </div>
 
-  <!-- 2. Các dòng kỹ thuật độc đáo -->
   <h2>Các kỹ thuật chạm khắc làm nên thương hiệu</h2>
   <div class="card-grid">
 
@@ -194,11 +179,10 @@
 
 </section>
 
-        <a href="lang-nghe.html" class="btn-xem">Quay lại danh sách làng nghề</a>
+        <a href="lang-nghe.php" class="btn-xem">Quay lại danh sách làng nghề</a>
 
     </main>
 
-    <!-- FOOTER: giống nhau ở mọi trang -->
     <footer>
         <p>&copy; 2026 - Đồ án cơ sở ngành | Sinh viên thực hiện: Nguyễn Minh Khang</p>
     </footer>

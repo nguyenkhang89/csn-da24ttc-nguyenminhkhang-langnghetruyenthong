@@ -1,41 +1,34 @@
 <!DOCTYPE html>
 <html lang="vi">
 <head>
-    <!-- Khai báo bảng mã tiếng Việt UTF-8 để không bị lỗi chữ -->
     <meta charset="UTF-8">
 
-    <!-- Giúp giao diện co giãn tốt trên điện thoại (Responsive) -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <!-- Tiêu đề hiển thị trên tab trình duyệt -->
     <title>Làng Tranh Đông Hồ - Làng Nghề Việt</title>
 
-    <!-- Phông chữ Google Fonts (có hỗ trợ tiếng Việt): Lora cho tiêu đề, Be Vietnam Pro cho nội dung -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600&family=Lora:wght@600;700&display=swap" rel="stylesheet">
 
-    <!-- Tất cả các trang dùng chung một file CSS -->
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <!-- HEADER: giống nhau ở mọi trang. Trang chi tiết làng nghề vẫn tô sáng mục "Danh Sách Làng Nghề" -->
     <header>
         <div class="logo">
             <h2>Làng Nghề Việt</h2>
         </div>
         <nav>
             <ul>
-                <li><a href="index.html">Trang Chủ</a></li>
-                <li><a href="lang-nghe.html" class="active">Danh Sách Làng Nghề</a></li>
-                <li><a href="san-pham.html">Sản Phẩm Nổi Bật</a></li>
-                <li><a href="lien-he.html">Liên Hệ</a></li>
+                <li><a href="index.php">Trang Chủ</a></li>
+                <li><a href="lang-nghe.php" class="active">Danh Sách Làng Nghề</a></li>
+                <li><a href="san-pham.php">Sản Phẩm Nổi Bật</a></li>
+<li><a href="lien-he.php">Liên Hệ</a></li>
             </ul>
         </nav>
     </header>
 
-    <!-- Dải tiêu đề của trang -->
     <section class="banner tieu-de-trang">
         <div class="banner-content">
             <h1>Làng Tranh Đông Hồ</h1>
@@ -45,28 +38,23 @@
 
     <main class="container chi-tiet">
 
-        <!-- Ảnh lớn đầu trang (CSS tự cắt về khung 16:8) -->
         <img class="anh-chi-tiet" src="images/langtranhdongho.jpg" alt="Làng tranh Đông Hồ">
 
         <!-- MỤC LỊCH SỬ LÀNG TRANH ĐÔNG HỒ -->
 <section class="lich-su-dong-ho">
   <h2>Lịch sử hình thành và phát triển Làng tranh dân gian Đông Hồ</h2>
 
-  <!-- 1. Nguồn gốc hình thành -->
   <h3>1. Nguồn gốc hình thành (Thế kỷ XVI)</h3>
   <p>Làng tranh Đông Hồ nằm bên bờ nam sông Đuống (thuộc xã Song Hồ, huyện Thuận Thành, tỉnh Bắc Ninh). Xưa kia, làng còn có tên gọi dân gian là <strong>làng Mái</strong>.</p>
   <p>Nghề làm tranh khắc gỗ dân gian tại đây có lịch sử lâu đời, bắt đầu hình thành từ khoảng <strong>thế kỷ XVI</strong> (thời nhà Mạc). Sự kết hợp giữa kỹ thuật khắc ván gỗ, chất liệu giấy dó bôi điệp và các màu sắc chế tác hoàn toàn từ thiên nhiên đã tạo nên nét độc bản cho dòng tranh Kinh Bắc này.</p>
 
-  <!-- 2. Thời kỳ Hưng thịnh -->
   <h3>2. Thời kỳ Hoàng kim (Thế kỷ XVIII - Đầu thế kỷ XX)</h3>
   <p>Đầu thế kỷ XIX đến năm 1945 được xem là thời kỳ phát triển rực rỡ nhất của làng tranh. Toàn bộ 17 dòng họ trong làng đều tham gia làm tranh.</p>
   <p>Hằng năm, cứ đến tháng Chạp, làng Đông Hồ lại nhộn nhịp họp các phiên chợ tranh Tết. Tranh Đông Hồ theo chân các thương lái đi khắp các tỉnh miền Bắc và miền Trung, trở thành nét sinh hoạt văn hóa không thể thiếu: <em>"Đắm tình treo tranh Tết, cầu may may mắn, phúc lộc"</em> của người Việt xưa.</p>
 
-  <!-- 3. Thăng trầm và Mai một -->
   <h3>3. Thăng trầm chiến tranh và nguy cơ mai một (Giữa thế kỷ XX)</h3>
   <p>Trải qua hai cuộc chiến tranh cùng sự thay đổi của đời sống kinh tế - xã hội, tập quán chơi tranh Tết dần suy giảm. Nhiều bản khắc gỗ cổ quý giá bị thất lạc hoặc hư hỏng. Sinh kế khó khăn khiến phần lớn các hộ gia đình trong làng phải chuyển sang làm đồ mã hoặc các nghề khác để sinh sống.</p>
 
-  <!-- 4. Phục hồi và Vinh danh Di sản -->
   <h3>4. Phục hồi di sản và vươn tầm quốc tế (Thập niên 1990 - Nay)</h3>
   <p>Nhờ sự tâm huyết của các nghệ nhân lão thành (tiêu biểu như Nghệ nhân Ưu tú Nguyễn Đăng Chế, Nghệ nhân Nhân dân Nguyễn Hữu Sam...), các ván khắc cổ và quy trình làm tranh thủ công nguyên bản đã được khôi phục:</p>
   <ul>
@@ -121,7 +109,6 @@
 <!-- MỤC SẢN PHẨM TIÊU BIỂU VÀ CÁC ĐỀ TÀI TRANH ĐÔNG HỒ -->
 <section class="san-pham-men-section">
   
-  <!-- 1. Sản phẩm tiêu biểu -->
   <h2>Sản phẩm tiêu biểu</h2>
   <div class="card-grid">
     
@@ -151,7 +138,6 @@
 
   </div>
 
-  <!-- 2. Các đề tài tranh đặc sắc -->
   <h2>Các nhóm đề tài tranh làm nên thương hiệu</h2>
   <div class="card-grid">
 
@@ -183,11 +169,10 @@
 
 </section>
 
-        <a href="lang-nghe.html" class="btn-xem">Quay lại danh sách làng nghề</a>
+        <a href="lang-nghe.php" class="btn-xem">Quay lại danh sách làng nghề</a>
 
     </main>
 
-    <!-- FOOTER: giống nhau ở mọi trang -->
     <footer>
         <p>&copy; 2026 - Đồ án cơ sở ngành | Sinh viên thực hiện: Nguyễn Minh Khang</p>
     </footer>

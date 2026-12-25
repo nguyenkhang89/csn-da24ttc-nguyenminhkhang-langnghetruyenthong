@@ -1,41 +1,34 @@
 <!DOCTYPE html>
 <html lang="vi">
 <head>
-    <!-- Khai báo bảng mã tiếng Việt UTF-8 để không bị lỗi chữ -->
     <meta charset="UTF-8">
 
-    <!-- Giúp giao diện co giãn tốt trên điện thoại (Responsive) -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <!-- Tiêu đề hiển thị trên tab trình duyệt -->
     <title>Làng Lụa Vạn Phúc - Làng Nghề Việt</title>
 
-    <!-- Phông chữ Google Fonts (có hỗ trợ tiếng Việt): Lora cho tiêu đề, Be Vietnam Pro cho nội dung -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600&family=Lora:wght@600;700&display=swap" rel="stylesheet">
 
-    <!-- Tất cả các trang dùng chung một file CSS -->
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <!-- HEADER: giống nhau ở mọi trang. Trang chi tiết làng nghề vẫn tô sáng mục "Danh Sách Làng Nghề" -->
     <header>
         <div class="logo">
             <h2>Làng Nghề Việt</h2>
         </div>
         <nav>
             <ul>
-                <li><a href="index.html">Trang Chủ</a></li>
-                <li><a href="lang-nghe.html" class="active">Danh Sách Làng Nghề</a></li>
-                <li><a href="san-pham.html">Sản Phẩm Nổi Bật</a></li>
-                <li><a href="lien-he.html">Liên Hệ</a></li>
+                <li><a href="index.php">Trang Chủ</a></li>
+                <li><a href="lang-nghe.php" class="active">Danh Sách Làng Nghề</a></li>
+                <li><a href="san-pham.php">Sản Phẩm Nổi Bật</a></li>
+<li><a href="lien-he.php">Liên Hệ</a></li>
             </ul>
         </nav>
     </header>
 
-    <!-- Dải tiêu đề của trang -->
     <section class="banner tieu-de-trang">
         <div class="banner-content">
             <h1>Làng Lụa Vạn Phúc</h1>
@@ -45,25 +38,21 @@
 
     <main class="container chi-tiet">
 
-        <!-- Ảnh lớn đầu trang (CSS tự cắt về khung 16:8) -->
         <img class="anh-chi-tiet" src="images/langluavanphuc.webp" alt="Làng lụa Vạn Phúc">
 
         <!-- MỤC LỊCH SỬ LÀNG LỤA VẠN PHÚC -->
 <section class="lich-su-van-phuc">
   <h2>Lịch sử hình thành và phát triển Làng lụa Vạn Phúc</h2>
 
-  <!-- 1. Nguồn gốc hình thành -->
   <h3>1. Khởi nguồn di sản nghìn năm (Thế kỷ IX)</h3>
   <p>Làng lụa Vạn Phúc nằm bên bờ sông Nhuệ (phường Vạn Phúc, quận Hà Đông, Hà Nội) có lịch sử lâu đời bậc nhất Việt Nam với bề dày hơn 1.000 năm tồn tại.</p>
   <p>Theo thần tích và ngọc phả còn lưu giữ, nghề dệt lụa ở đây gắn liền với công lao của bà <strong>A Lã Thị Nương</strong> (có nơi ghi Lã Thị Nga). Khoảng thế kỷ IX, bà theo chồng về sinh sống và đã truyền dạy cho nhân dân kỹ thuật trồng dâu, nuôi tằm, kéo tơ và dệt vải. Cảm phục tấm lòng nhân hậu và công lao giúp dân phồn thịnh, khi bà qua đời, dân làng đã lập đền thờ và suy tôn bà làm <strong>Thành hoàng làng</strong> kiêm <strong>Tổ nghề dệt lụa</strong>.</p>
   <p>Xưa kia, làng có tên gọi ban đầu là <strong>Trang Vạn Bảo</strong>. Đến cuối thế kỷ XIX, do kiêng kỵ húy tên riêng của vua Thành Thái (tên khai sinh là Bảo Lân), làng mới chính thức đổi tên thành <strong>Vạn Phúc</strong>.</p>
 
-  <!-- 2. Thời kỳ Phong kiến -->
   <h3>2. Thời kỳ Phong kiến: Đỉnh cao tiến vua và dòng Lụa Vân huyền thoại</h3>
   <p>Trong suốt các triều đại phong kiến Lý - Trần - Lê, lụa Vạn Phúc đã trở thành danh phẩm quý giá được ưa chuộng khắp chốn Kinh thành Thăng Long. Đặc biệt dưới thời nhà Nguyễn, lụa Vạn Phúc vinh dự được chọn làm <strong>vật phẩm tiến cống triều đình</strong> để may quốc phục cho hoàng gia và quan lại.</p>
   <p>Sản phẩm nổi tiếng nhất chính là <strong>Lụa Vân</strong> – loại lụa mỏng mượt có hoa văn chìm nổi tinh xảo. Thợ dệt Vạn Phúc khéo léo phối hợp sợi ngang và sợi dọc để tạo ra hiệu ứng khi soi qua ánh sáng mới thấy rõ hoa văn, mang lại cảm giác ngày đông thì ấm, ngày hè thì mát.</p>
 
-  <!-- 3. Thời kỳ Pháp thuộc &amp; Vươn tầm quốc tế -->
   <h3>3. Thời kỳ Pháp thuộc: "Đệ nhất tinh xảo Đông Dương" (Đầu thế kỷ XX)</h3>
   <p>Đầu thế kỷ XX, lụa Vạn Phúc bước ra khỏi bờ cõi quốc gia và tạo dấu ấn mạnh mẽ trên thị trường quốc tế qua các kỳ Hội chợ Đấu xảo lớn do Pháp tổ chức:</p>
   <ul>
@@ -71,11 +60,9 @@
     <li><strong>Năm 1932:</strong> Góp mặt tại Paris và được giới mỹ thuật Châu Âu ca ngợi là <em>"Đệ nhất tinh xảo của vùng Đông Dương"</em>. Sau sự kiện này, lụa Vạn Phúc chính thức được xuất khẩu sang thị trường các nước Châu Âu.</li>
   </ul>
 
-  <!-- 4. Thăng trầm và Khôi phục -->
   <h3>4. Thời kỳ thăng trầm và bảo tồn làng nghề (1954 – 1986)</h3>
   <p>Trải qua hai cuộc chiến tranh và thời kỳ bao cấp, sản xuất được tập trung về mô hình Hợp tác xã dệt lụa. Có những thời điểm làng nghề gặp muôn vàn khó khăn, khung cửi xếp xó và nhiều người thợ phải bỏ quê đi làm thuê. Tuy nhiên, nhờ tâm huyết của các nghệ nhân đời trước, tiếng thoi đưa vẫn được duy trì, giữ cho ngọn lửa nghề không bị mai một.</p>
 
-  <!-- 5. Đổi mới và Hội nhập ngày nay -->
   <h3>5. Thời kỳ Đổi mới và Hội nhập di sản thế giới (Năm 1986 – Nay)</h3>
   <p>Bước vào thời kỳ Đổi mới, Vạn Phúc chuyển hướng mạnh mẽ sang mô hình kinh tế hộ gia đình kết hợp doanh nghiệp tư nhân, cải tiến máy móc nhưng giữ nguyên kỹ thuật dệt tơ tằm truyền thống:</p>
   <ul>
@@ -87,7 +74,6 @@
 </section>
     
        <!-- MỤC QUY TRÌNH DỆT LỤA VẠN PHÚC -->
-<!-- MỤC QUY TRÌNH SẢN XUẤT LỤA VẠN PHÚC (THEO THỰC TẾ XƯỞNG NGHỆ NHÂN) -->
 <section class="quy-trinh-van-phuc-thuc-te">
   <h2>Quy trình sản xuất lụa tơ tằm Vạn Phúc</h2>
   <ol class="cac-buoc">
@@ -147,7 +133,6 @@
 <!-- MỤC SẢN PHẨM TIÊU BIỂU VÀ DÒNG LỤA ĐẶC TRƯNG VẠN PHÚC -->
 <section class="san-pham-men-section">
   
-  <!-- 1. Sản phẩm tiêu biểu -->
   <h2>Sản phẩm tiêu biểu</h2>
   <div class="card-grid">
     
@@ -177,7 +162,6 @@
 
   </div>
 
-  <!-- 2. Các dòng lụa độc đáo -->
   <h2>Các dòng lụa độc đáo làm nên thương hiệu</h2>
   <div class="card-grid">
 
@@ -209,11 +193,10 @@
 
 </section>
 
-        <a href="lang-nghe.html" class="btn-xem">Quay lại danh sách làng nghề</a>
+        <a href="lang-nghe.php" class="btn-xem">Quay lại danh sách làng nghề</a>
 
     </main>
 
-    <!-- FOOTER: giống nhau ở mọi trang -->
     <footer>
         <p>&copy; 2026 - Đồ án cơ sở ngành | Sinh viên thực hiện: Nguyễn Minh Khang</p>
     </footer>
