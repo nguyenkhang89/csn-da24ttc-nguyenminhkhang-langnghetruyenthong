@@ -97,7 +97,6 @@ if (empty($_SESSION['admin_logged_in'])):
     </form>
 
     <p><a href="../lang-nghe.php">Về website</a></p>
-    <p>Tài khoản demo: admin / admin123</p>
 </main>
 
 </body>
