@@ -64,7 +64,6 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             <ul>
                 <li><a href="index.php">Trang Chủ</a></li>
                 <li><a href="lang-nghe.php">Danh Sách Làng Nghề</a></li>
-                <li><a href="san-pham.php">Sản Phẩm Nổi Bật</a></li>
                 <li><a href="lien-he.php" class="active">Liên Hệ</a></li>
             </ul>
         </nav>

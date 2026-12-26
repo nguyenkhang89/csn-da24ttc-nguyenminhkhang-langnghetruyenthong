@@ -3,13 +3,11 @@
 session_start();
 require_once __DIR__ . '/../config.php';
 
-// Chỉ cho phép quản trị viên đã đăng nhập truy cập
 if (empty($_SESSION['admin_logged_in'])) {
     header('Location: index.php');
     exit;
 }
 
-// Xử lý xóa góp ý
 if (isset($_POST['delete'])) {
     $id = (int)($_POST['id'] ?? 0);
 
@@ -22,8 +20,7 @@ if (isset($_POST['delete'])) {
     exit;
 }
 
-// Lấy danh sách góp ý
-$stmt = $pdo->query("SELECT * FROM gop_y ORDER BY id DESC");
+$stmt = $pdo->query("SELECT * FROM gop_y ORDER BY created_at DESC, id DESC");
 $rows = $stmt->fetchAll();
 ?>
 
@@ -37,7 +34,7 @@ $rows = $stmt->fetchAll();
 
     <style>
         .feedback-wrap {
-            max-width: 1000px;
+            max-width: 1100px;
             margin: 35px auto;
             padding: 0 18px;
         }
@@ -73,6 +70,11 @@ $rows = $stmt->fetchAll();
             white-space: pre-wrap;
         }
 
+        .feedback-time {
+            min-width: 140px;
+            white-space: nowrap;
+        }
+
         @media(max-width: 700px) {
             .table-scroll {
                 overflow-x: auto;
@@ -104,6 +106,7 @@ $rows = $stmt->fetchAll();
                     <th>Họ tên</th>
                     <th>Email</th>
                     <th>Nội dung góp ý</th>
+                    <th>Thời gian gửi</th>
                     <th>Thao tác</th>
                 </tr>
 
@@ -112,6 +115,11 @@ $rows = $stmt->fetchAll();
                         <td><?= htmlspecialchars($row['ho_ten']) ?></td>
                         <td><?= htmlspecialchars($row['email']) ?></td>
                         <td class="feedback-content"><?= htmlspecialchars($row['noi_dung']) ?></td>
+                        <td class="feedback-time">
+                            <?= !empty($row['created_at'])
+                                ? date('d/m/Y H:i', strtotime($row['created_at']))
+                                : 'Không xác định' ?>
+                        </td>
                         <td>
                             <form method="post"
                                 onsubmit="return confirm('Bạn có chắc muốn xóa góp ý này?')">

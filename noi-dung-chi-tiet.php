@@ -374,6 +374,24 @@ body .new-info-item {
     font-family: Arial, Tahoma, sans-serif !important;
     letter-spacing: normal !important;
 }
+body * {
+    letter-spacing: normal !important;
+    word-spacing: normal !important;
+    font-kerning: normal;
+}
+
+input,
+textarea,
+select,
+button,
+label,
+h1, h2, h3, h4,
+p, span, a, strong {
+    font-family: Arial, Tahoma, sans-serif;
+    letter-spacing: normal !important;
+    word-spacing: normal !important;
+}
+
     </style>
 </head>
 
@@ -388,7 +406,6 @@ body .new-info-item {
         <ul>
             <li><a href="index.php">Trang Chủ</a></li>
             <li><a href="lang-nghe.php" class="active">Danh Sách Làng Nghề</a></li>
-            <li><a href="san-pham.php">Sản Phẩm Nổi Bật</a></li>
             <li><a href="lien-he.php">Liên Hệ</a></li>
         </ul>
     </nav>

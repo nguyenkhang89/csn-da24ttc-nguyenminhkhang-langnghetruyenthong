@@ -23,7 +23,6 @@
             <ul>
                 <li><a href="index.php">Trang Chủ</a></li>
                 <li><a href="lang-nghe.php" class="active">Danh Sách Làng Nghề</a></li>
-                <li><a href="san-pham.php">Sản Phẩm Nổi Bật</a></li>
 <li><a href="lien-he.php">Liên Hệ</a></li>
             </ul>
         </nav>

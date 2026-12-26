@@ -11,7 +11,7 @@ $sql = "SELECT * FROM villages WHERE 1=1";
 $params = [];
 
 if ($q !== '') {
-    $sql .= " AND (name LIKE :q OR craft_type LIKE :q OR address LIKE :q OR description LIKE :q)";
+    $sql .= " AND (name LIKE :q OR craft_type LIKE :q OR address LIKE :q  )";
     $params[':q'] = '%' . $q . '%';
 }
 
@@ -115,6 +115,7 @@ $crafts = $pdo->query("
                 grid-template-columns: 1fr;
             }
         }
+        
     </style>
 </head>
 
@@ -129,7 +130,6 @@ $crafts = $pdo->query("
             <ul>
                 <li><a href="index.php">Trang Chủ</a></li>
                 <li><a href="lang-nghe.php" class="active">Danh Sách Làng Nghề</a></li>
-                <li><a href="san-pham.php">Sản Phẩm Nổi Bật</a></li>
                 <li><a href="lien-he.php">Liên Hệ</a></li>
             </ul>
         </nav>

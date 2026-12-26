@@ -12,6 +12,15 @@
     <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600&family=Lora:wght@600;700&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="style.css">
+    <style>
+       .grid-langnghe,
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 24px;
+}
+}
+</style>
 </head>
 <body>
 
@@ -23,7 +32,6 @@
             <ul>
                 <li><a href="index.php" class="active">Trang Chủ</a></li>
                 <li><a href="lang-nghe.php">Danh Sách Làng Nghề</a></li>
-                <li><a href="san-pham.php">Sản Phẩm Nổi Bật</a></li>
                 <li><a href="lien-he.php">Liên Hệ</a></li>
             </ul>
         </nav>
@@ -106,8 +114,7 @@
             <p class="nut-giua"><a href="lang-nghe.php" class="btn-xem">Xem tất cả làng nghề</a></p>
         </section>
 
-        <!-- LỐI TẮT SANG CÁC TRANG KHÁC: cả khối card là một liên kết -->
-        <section class="nen-trang">
+       <section class="nen-trang">
             <div class="container">
                 <h2 class="section-title">Khám Phá Trang Web</h2>
 
@@ -120,12 +127,7 @@
                         </div>
                     </a>
 
-                    <a href="san-pham.php" class="card">
-                        <div class="card-body">
-                            <h3>Sản Phẩm Nổi Bật</h3>
-                            <p>Những sản phẩm thủ công làm nên tên tuổi của các làng nghề.</p>
-                        </div>
-                    </a>
+                  
 
                     <a href="lien-he.php" class="card">
                         <div class="card-body">
@@ -137,7 +139,6 @@
                 </div>
             </div>
         </section>
-
     </main>
 
     <footer>
