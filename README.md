@@ -1,92 +1,97 @@
-# Website giới thiệu làng nghề truyền thống Việt Nam
+# WEBSITE GIỚI THIỆU LÀNG NGHỀ TRUYỀN THỐNG VIỆT NAM
 
 ## 1. Giới thiệu
 
-Đồ án Cơ sở ngành với đề tài **Xây dựng website giới thiệu làng nghề truyền thống Việt Nam**.
+Website giới thiệu các làng nghề truyền thống Việt Nam, cung cấp thông tin về lịch sử, sản phẩm, quy trình và kỹ thuật của các làng nghề. Website có chức năng tìm kiếm, lọc theo khu vực, gửi góp ý và trang quản trị nội dung.
 
-Website được xây dựng nhằm giới thiệu thông tin về các làng nghề truyền thống Việt Nam, giúp người dùng tìm hiểu về lịch sử hình thành, sản phẩm tiêu biểu và quy trình sản xuất của từng làng nghề.
+## 2. Công nghệ sử dụng
 
-## 2. Chức năng chính
+- HTML, CSS, JavaScript
+- PHP
+- MySQL
 
-### Dành cho người dùng
-- Xem thông tin giới thiệu về website.
-- Xem danh sách các làng nghề truyền thống.
-- Tìm kiếm làng nghề theo từ khóa.
-- Lọc danh sách làng nghề theo khu vực/miền.
-- Xem nội dung chi tiết của từng làng nghề.
-- Gửi góp ý thông qua biểu mẫu liên hệ.
+## 3. Yêu cầu trước khi chạy
 
-### Dành cho quản trị viên
-- Đăng nhập trang quản trị.
-- Thêm làng nghề mới.
-- Chỉnh sửa thông tin làng nghề.
-- Xóa làng nghề.
-- Xem và quản lý nội dung góp ý do người dùng gửi.
+Máy tính cần có:
+1. PHP 8 trở lên và bật extension `pdo_mysql`.
+2. MySQL Server đang hoạt động.
+3. Công cụ nhập dữ liệu SQL, chẳng hạn MySQL Workbench.
 
-## 3. Công nghệ sử dụng
+Không bắt buộc cài XAMPP hoặc Laragon nếu máy đã có PHP và MySQL riêng.
 
-- **HTML**: xây dựng cấu trúc các trang web.
-- **CSS**: thiết kế giao diện và trình bày nội dung.
-- **JavaScript**: hỗ trợ một số tương tác trên giao diện.
-- **PHP**: xử lý dữ liệu và các chức năng phía máy chủ.
-- **MySQL**: lưu trữ dữ liệu của website.
+## 4. Hướng dẫn cài đặt và chạy website
 
+### Bước 1. Giải nén mã nguồn
 
-## 4. Hướng dẫn cài đặt và chạy chương trình
+Giải nén dự án vào một thư mục trên máy tính. Mở CMD/Terminal tại thư mục gốc của dự án, nơi có các file `index.php`, `config.php` và `database.sql`.
 
-Website được chạy trong môi trường máy cục bộ (localhost).
+### Bước 2. Khởi động MySQL
 
-### Yêu cầu
+Mở dịch vụ MySQL trên máy tính và bảo đảm dịch vụ đang chạy.
 
-- PHP 8.3 trở lên.
-- MySQL 8.x.
-- Trình duyệt web hiện đại.
+### Bước 3. Nhập cơ sở dữ liệu
 
-### Các bước thực hiện
+Thực hiện bằng MySQL Workbench:
 
-**Bước 1.** Tải repository về máy hoặc clone bằng Git:
+1. Mở MySQL Workbench và kết nối đến máy chủ MySQL trên máy tính.
+2. Chọn **Server → Data Import**.
+3. Chọn **Import from Self-Contained File**.
+4. Chọn file `database.sql` trong thư mục gốc của dự án.
+5. Nhấn **Start Import** và chờ nhập dữ liệu hoàn tất.
 
-```bash
-git clone https://github.com/nguyenkhang89/csn-da24ttc-nguyenminhkhang-langnghetruyenthong.git
-```
+File SQL sẽ tạo cơ sở dữ liệu `lang_nghe_viet`, các bảng cần thiết và dữ liệu làng nghề mẫu.
 
-**Bước 2.** Khởi động dịch vụ MySQL.
+**Lưu ý:** File SQL có lệnh xóa và tạo lại bảng `villages` và `village_detail_content`. Nếu đã có dữ liệu cũ trong các bảng này, hãy sao lưu trước khi nhập lại.
 
-**Bước 3.** Tạo cơ sở dữ liệu có tên `lang_nghe_viet` và nhập tệp SQL đi kèm dự án để tạo các bảng và dữ liệu ban đầu.
+### Bước 4. Kiểm tra kết nối MySQL
 
-**Bước 4.** Kiểm tra cấu hình kết nối cơ sở dữ liệu trong mã nguồn, bảo đảm thông tin máy chủ, tài khoản, mật khẩu và tên cơ sở dữ liệu phù hợp với máy đang sử dụng.
+Mở file `config.php` ở thư mục gốc và kiểm tra thông tin kết nối hiện được khai báo:
 
-**Bước 5.** Mở Command Prompt/Terminal tại thư mục chứa mã nguồn PHP của website và chạy:
+- Máy chủ: `127.0.0.1`
+- Tên cơ sở dữ liệu: `lang_nghe_viet`
+- Tài khoản MySQL: `root`
+- Mật khẩu MySQL: `khang`
+
+Nếu tài khoản hoặc mật khẩu MySQL trên máy đang sử dụng khác với thông tin trên, hãy sửa `DB_USER` và `DB_PASS` trong `config.php` cho phù hợp.
+
+### Bước 5. Khởi chạy website
+
+Trong CMD/Terminal, tại thư mục gốc dự án, chạy lệnh:
 
 ```bash
 php -S localhost:8000
 ```
 
-**Bước 6.** Mở trình duyệt và truy cập:
+Giữ cửa sổ CMD/Terminal mở trong khi sử dụng website.
 
-```text
-http://localhost:8000
-```
+### Bước 6. Truy cập website
 
-Để sử dụng trang quản trị, truy cập đường dẫn `/admin` sau khi website đã chạy và đăng nhập bằng tài khoản quản trị được cấu hình trong dự án.
+Mở trình duyệt và truy cập:
 
-## 5. Cơ sở dữ liệu
+- Website: http://localhost:8000
+- Trang quản trị: http://localhost:8000/admin
 
-Website sử dụng cơ sở dữ liệu MySQL có tên `lang_nghe_viet`. Các bảng dữ liệu chính gồm:
+## 5. Tài khoản đăng nhập quản trị
 
-- `villages`: lưu thông tin các làng nghề.
-- `village_detail_content`: lưu nội dung chi tiết của làng nghề.
-- `gop_y`: lưu nội dung góp ý do người dùng gửi.
+Tài khoản được khai báo trong file `admin/index.php`:
 
-## 6. Tác giả và thông tin liên hệ
+| Thông tin | Giá trị |
+|---|---|
+| Tên đăng nhập | `admin` |
+| Mật khẩu | `admin123` |
+| Đường dẫn đăng nhập | http://localhost:8000/admin |
 
-- **Sinh viên thực hiện:** Nguyễn Minh Khang
+Sau khi đăng nhập, người quản trị có thể thêm, chỉnh sửa, xóa thông tin làng nghề và xem các góp ý từ người dùng.
+
+## 6. Các bảng dữ liệu chính
+
+- `villages`: lưu thông tin cơ bản của các làng nghề.
+- `village_detail_content`: lưu nội dung chi tiết của các làng nghề được quản lý bằng trang quản trị.
+- `gop_y`: lưu góp ý từ người dùng.
+
+## 7. Thông tin sinh viên thực hiện
+
+- **Sinh viên:** Nguyễn Minh Khang
 - **Lớp:** DA24TTC
 - **Trường:** Trường Đại học Trà Vinh
 - **Giảng viên hướng dẫn:** Trầm Hoàng Nam
-- **Email:** nguyenminhkhangphucuong@gmail.com
-- **Điện thoại:** 0923688031
-
----
-
-*Tài liệu README được sử dụng để giới thiệu đồ án và hướng dẫn người đọc cài đặt, chạy thử website trên máy cục bộ.*
