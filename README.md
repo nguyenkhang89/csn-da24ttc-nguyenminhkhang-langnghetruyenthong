@@ -92,6 +92,9 @@ Sau khi đăng nhập, người quản trị có thể thêm, chỉnh sửa, xó
 ## 7. Thông tin sinh viên thực hiện
 
 - **Sinh viên:** Nguyễn Minh Khang
+- **MSSV:** 110124089
+- **Email** nguyenminhkhangphucuong@gmail.com
+- **SDT** 0923688031
 - **Lớp:** DA24TTC
 - **Trường:** Trường Đại học Trà Vinh
 - **Giảng viên hướng dẫn:** Trầm Hoàng Nam
