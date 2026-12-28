@@ -31,16 +31,8 @@ Website được xây dựng nhằm giới thiệu thông tin về các làng ng
 - **PHP**: xử lý dữ liệu và các chức năng phía máy chủ.
 - **MySQL**: lưu trữ dữ liệu của website.
 
-## 4. Cấu trúc repository
 
-```text
-.
-├── src/       # Mã nguồn website
-├── thesis/    # Tài liệu đồ án
-└── README.md  # Tài liệu hướng dẫn và giới thiệu dự án
-```
-
-## 5. Hướng dẫn cài đặt và chạy chương trình
+## 4. Hướng dẫn cài đặt và chạy chương trình
 
 Website được chạy trong môi trường máy cục bộ (localhost).
 
@@ -78,7 +70,7 @@ http://localhost:8000
 
 Để sử dụng trang quản trị, truy cập đường dẫn `/admin` sau khi website đã chạy và đăng nhập bằng tài khoản quản trị được cấu hình trong dự án.
 
-## 6. Cơ sở dữ liệu
+## 5. Cơ sở dữ liệu
 
 Website sử dụng cơ sở dữ liệu MySQL có tên `lang_nghe_viet`. Các bảng dữ liệu chính gồm:
 
@@ -86,14 +78,14 @@ Website sử dụng cơ sở dữ liệu MySQL có tên `lang_nghe_viet`. Các b
 - `village_detail_content`: lưu nội dung chi tiết của làng nghề.
 - `gop_y`: lưu nội dung góp ý do người dùng gửi.
 
-## 7. Tác giả và thông tin liên hệ
+## 6. Tác giả và thông tin liên hệ
 
 - **Sinh viên thực hiện:** Nguyễn Minh Khang
 - **Lớp:** DA24TTC
 - **Trường:** Trường Đại học Trà Vinh
-- **Giảng viên hướng dẫn:** [Bổ sung họ tên giảng viên hướng dẫn]
-- **Email:** [Bổ sung địa chỉ email]
-- **Điện thoại:** [Bổ sung số điện thoại]
+- **Giảng viên hướng dẫn:** Trầm Hoàng Nam
+- **Email:** nguyenminhkhangphucuong@gmail.com
+- **Điện thoại:** 0923688031
 
 ---
 
