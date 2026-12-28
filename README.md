@@ -1,16 +1,37 @@
-# WEBSITE GIỚI THIỆU LÀNG NGHỀ TRUYỀN THỐNG VIỆT NAM
+# Website giới thiệu làng nghề truyền thống Việt Nam
 
 ## 1. Giới thiệu
 
-Website giới thiệu các làng nghề truyền thống Việt Nam, cung cấp thông tin về lịch sử, sản phẩm, quy trình và kỹ thuật của các làng nghề. Website có chức năng tìm kiếm, lọc theo khu vực, gửi góp ý và trang quản trị nội dung.
+Đồ án Cơ sở ngành với đề tài **Xây dựng website giới thiệu làng nghề truyền thống Việt Nam**.
 
-## 2. Công nghệ sử dụng
+Website được xây dựng nhằm giới thiệu thông tin về các làng nghề truyền thống Việt Nam, giúp người dùng tìm hiểu về lịch sử hình thành, sản phẩm tiêu biểu và quy trình sản xuất của từng làng nghề.
 
-- HTML, CSS, JavaScript
-- PHP
-- MySQL
+## 2. Chức năng chính
 
-## 3. Yêu cầu trước khi chạy
+### Dành cho người dùng
+- Xem thông tin giới thiệu về website.
+- Xem danh sách các làng nghề truyền thống.
+- Tìm kiếm làng nghề theo từ khóa.
+- Lọc danh sách làng nghề theo khu vực/miền.
+- Xem nội dung chi tiết của từng làng nghề.
+- Gửi góp ý thông qua biểu mẫu liên hệ.
+
+### Dành cho quản trị viên
+- Đăng nhập trang quản trị.
+- Thêm làng nghề mới.
+- Chỉnh sửa thông tin làng nghề.
+- Xóa làng nghề.
+- Xem và quản lý nội dung góp ý do người dùng gửi.
+
+## 3. Công nghệ sử dụng
+
+- **HTML**: xây dựng cấu trúc các trang web.
+- **CSS**: thiết kế giao diện và trình bày nội dung.
+- **JavaScript**: hỗ trợ một số tương tác trên giao diện.
+- **PHP**: xử lý dữ liệu và các chức năng phía máy chủ.
+- **MySQL**: lưu trữ dữ liệu của website.
+
+## 4. Yêu cầu trước khi chạy
 
 Máy tính cần có:
 1. PHP 8 trở lên và bật extension `pdo_mysql`.
@@ -19,7 +40,7 @@ Máy tính cần có:
 
 Không bắt buộc cài XAMPP hoặc Laragon nếu máy đã có PHP và MySQL riêng.
 
-## 4. Hướng dẫn cài đặt và chạy website
+## 5. Hướng dẫn cài đặt và chạy website
 
 ### Bước 1. Giải nén mã nguồn
 
@@ -71,7 +92,7 @@ Mở trình duyệt và truy cập:
 - Website: http://localhost:8000
 - Trang quản trị: http://localhost:8000/admin
 
-## 5. Tài khoản đăng nhập quản trị
+## 6. Tài khoản đăng nhập quản trị
 
 Tài khoản được khai báo trong file `admin/index.php`:
 
@@ -83,13 +104,13 @@ Tài khoản được khai báo trong file `admin/index.php`:
 
 Sau khi đăng nhập, người quản trị có thể thêm, chỉnh sửa, xóa thông tin làng nghề và xem các góp ý từ người dùng.
 
-## 6. Các bảng dữ liệu chính
+## 7. Các bảng dữ liệu chính
 
 - `villages`: lưu thông tin cơ bản của các làng nghề.
 - `village_detail_content`: lưu nội dung chi tiết của các làng nghề được quản lý bằng trang quản trị.
 - `gop_y`: lưu góp ý từ người dùng.
 
-## 7. Thông tin sinh viên thực hiện
+## 8. Thông tin sinh viên thực hiện
 
 - **Sinh viên:** Nguyễn Minh Khang
 - **MSSV:** 110124089
